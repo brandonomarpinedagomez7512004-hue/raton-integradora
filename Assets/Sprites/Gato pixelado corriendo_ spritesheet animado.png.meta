@@ -1,0 +1,956 @@
+fileFormatVersion: 2
+guid: d5440bf3c5d68e14ba2af120a5bf75b9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7976333456454530841
+    second: Gato pixelado corriendo_ spritesheet animado_0
+  - first:
+      213: -1713050069116829646
+    second: Gato pixelado corriendo_ spritesheet animado_1
+  - first:
+      213: 5141911243739932554
+    second: Gato pixelado corriendo_ spritesheet animado_2
+  - first:
+      213: -2429755796013155480
+    second: Gato pixelado corriendo_ spritesheet animado_3
+  - first:
+      213: 6066835150623262336
+    second: Gato pixelado corriendo_ spritesheet animado_4
+  - first:
+      213: 1208372257740850925
+    second: Gato pixelado corriendo_ spritesheet animado_5
+  - first:
+      213: -6328820441735145184
+    second: Gato pixelado corriendo_ spritesheet animado_6
+  - first:
+      213: -772669599536602010
+    second: Gato pixelado corriendo_ spritesheet animado_7
+  - first:
+      213: -4577754068556277419
+    second: Gato pixelado corriendo_ spritesheet animado_8
+  - first:
+      213: 1529518506966327516
+    second: Gato pixelado corriendo_ spritesheet animado_9
+  - first:
+      213: -5955753253451279323
+    second: Gato pixelado corriendo_ spritesheet animado_10
+  - first:
+      213: -8962447341667578695
+    second: Gato pixelado corriendo_ spritesheet animado_11
+  - first:
+      213: -1091462409281843654
+    second: Gato pixelado corriendo_ spritesheet animado_12
+  - first:
+      213: 538291926830249271
+    second: Gato pixelado corriendo_ spritesheet animado_13
+  - first:
+      213: -7968177224680065016
+    second: Gato pixelado corriendo_ spritesheet animado_14
+  - first:
+      213: -2786458552670380029
+    second: Gato pixelado corriendo_ spritesheet animado_15
+  - first:
+      213: 8662979963504462355
+    second: Gato pixelado corriendo_ spritesheet animado_16
+  - first:
+      213: -197840326379343155
+    second: Gato pixelado corriendo_ spritesheet animado_17
+  - first:
+      213: -4623213470762923236
+    second: Gato pixelado corriendo_ spritesheet animado_18
+  - first:
+      213: 5143213997339912527
+    second: Gato pixelado corriendo_ spritesheet animado_19
+  - first:
+      213: 2292867335912308071
+    second: Gato pixelado corriendo_ spritesheet animado_20
+  - first:
+      213: 8520003884583164841
+    second: Gato pixelado corriendo_ spritesheet animado_21
+  - first:
+      213: -6052624373671120273
+    second: Gato pixelado corriendo_ spritesheet animado_22
+  - first:
+      213: 5661739297661310213
+    second: Gato pixelado corriendo_ spritesheet animado_23
+  - first:
+      213: 2246316419735737387
+    second: Gato pixelado corriendo_ spritesheet animado_24
+  - first:
+      213: -7136027354670255656
+    second: Gato pixelado corriendo_ spritesheet animado_25
+  - first:
+      213: -5770506970637352038
+    second: Gato pixelado corriendo_ spritesheet animado_26
+  - first:
+      213: 3126900825202587419
+    second: Gato pixelado corriendo_ spritesheet animado_27
+  - first:
+      213: 7256009366325105431
+    second: Gato pixelado corriendo_ spritesheet animado_28
+  - first:
+      213: 1842721753874751287
+    second: Gato pixelado corriendo_ spritesheet animado_29
+  - first:
+      213: 5899112104795420642
+    second: Gato pixelado corriendo_ spritesheet animado_30
+  - first:
+      213: 9051301141393644557
+    second: Gato pixelado corriendo_ spritesheet animado_31
+  - first:
+      213: -925766051635018031
+    second: Gato pixelado corriendo_ spritesheet animado_32
+  - first:
+      213: 4307660151637491585
+    second: Gato pixelado corriendo_ spritesheet animado_33
+  - first:
+      213: 7831434373584676517
+    second: Gato pixelado corriendo_ spritesheet animado_34
+  - first:
+      213: 8167325022213012442
+    second: Gato pixelado corriendo_ spritesheet animado_35
+  - first:
+      213: -6070459804999131223
+    second: Gato pixelado corriendo_ spritesheet animado_36
+  - first:
+      213: -7821838632500753851
+    second: Gato pixelado corriendo_ spritesheet animado_37
+  - first:
+      213: -5144908355548304142
+    second: Gato pixelado corriendo_ spritesheet animado_38
+  - first:
+      213: -4612947899898271356
+    second: Gato pixelado corriendo_ spritesheet animado_39
+  - first:
+      213: -2525036702309076547
+    second: Gato pixelado corriendo_ spritesheet animado_40
+  - first:
+      213: -1772799665472049285
+    second: Gato pixelado corriendo_ spritesheet animado_41
+  - first:
+      213: 4069278970070325242
+    second: Gato pixelado corriendo_ spritesheet animado_42
+  - first:
+      213: -6711095032225163964
+    second: Gato pixelado corriendo_ spritesheet animado_43
+  - first:
+      213: -2526658321366177803
+    second: Gato pixelado corriendo_ spritesheet animado_44
+  - first:
+      213: 4859257028876776474
+    second: Gato pixelado corriendo_ spritesheet animado_45
+  - first:
+      213: -7421222049264603794
+    second: Gato pixelado corriendo_ spritesheet animado_46
+  - first:
+      213: 4775118379211559793
+    second: Gato pixelado corriendo_ spritesheet animado_47
+  - first:
+      213: -5068037565013442955
+    second: Gato pixelado corriendo_ spritesheet animado_48
+  - first:
+      213: -551116384744498191
+    second: Gato pixelado corriendo_ spritesheet animado_49
+  - first:
+      213: -7976940741092018902
+    second: Gato pixelado corriendo_ spritesheet animado_50
+  - first:
+      213: 185083640869487571
+    second: Gato pixelado corriendo_ spritesheet animado_51
+  - first:
+      213: -1030158066666586105
+    second: Gato pixelado corriendo_ spritesheet animado_52
+  - first:
+      213: -1036236613713635375
+    second: Gato pixelado corriendo_ spritesheet animado_53
+  - first:
+      213: 7648385132719850993
+    second: Gato pixelado corriendo_ spritesheet animado_54
+  - first:
+      213: 6165556673757972857
+    second: Gato pixelado corriendo_ spritesheet animado_55
+  - first:
+      213: -8216700978446684884
+    second: Gato pixelado corriendo_ spritesheet animado_56
+  - first:
+      213: 8349462568262740053
+    second: Gato pixelado corriendo_ spritesheet animado_57
+  - first:
+      213: 506909576007377734
+    second: Gato pixelado corriendo_ spritesheet animado_58
+  - first:
+      213: -7495495302971429883
+    second: Gato pixelado corriendo_ spritesheet animado_59
+  - first:
+      213: 6502303973952288241
+    second: Gato pixelado corriendo_ spritesheet animado_60
+  - first:
+      213: -6559216605512915138
+    second: Gato pixelado corriendo_ spritesheet animado_61
+  - first:
+      213: -362904341149332582
+    second: Gato pixelado corriendo_ spritesheet animado_62
+  - first:
+      213: -8651163029242138353
+    second: Gato pixelado corriendo_ spritesheet animado_63
+  - first:
+      213: 7913586540090444519
+    second: Gato pixelado corriendo_ spritesheet animado_64
+  - first:
+      213: -3339764877731889236
+    second: Gato pixelado corriendo_ spritesheet animado_65
+  - first:
+      213: -305842003734222682
+    second: Gato pixelado corriendo_ spritesheet animado_66
+  - first:
+      213: 592291076466382877
+    second: Gato pixelado corriendo_ spritesheet animado_67
+  - first:
+      213: -5226601002074659137
+    second: Gato pixelado corriendo_ spritesheet animado_68
+  - first:
+      213: 114843905700103746
+    second: Gato pixelado corriendo_ spritesheet animado_69
+  - first:
+      213: 3415500154784640123
+    second: Gato pixelado corriendo_ spritesheet animado_70
+  - first:
+      213: -1897245561896578363
+    second: Gato pixelado corriendo_ spritesheet animado_71
+  - first:
+      213: -2015123072346548983
+    second: Gato pixelado corriendo_ spritesheet animado_72
+  - first:
+      213: 379697719728674196
+    second: Gato pixelado corriendo_ spritesheet animado_73
+  - first:
+      213: -5052084572422462745
+    second: Gato pixelado corriendo_ spritesheet animado_74
+  - first:
+      213: 5348092787385290093
+    second: Gato pixelado corriendo_ spritesheet animado_75
+  - first:
+      213: 6336330464687261542
+    second: Gato pixelado corriendo_ spritesheet animado_76
+  - first:
+      213: 8193949413258198369
+    second: Gato pixelado corriendo_ spritesheet animado_77
+  - first:
+      213: 1812820083776463955
+    second: Gato pixelado corriendo_ spritesheet animado_78
+  - first:
+      213: -6774000550874306064
+    second: Gato pixelado corriendo_ spritesheet animado_79
+  - first:
+      213: -1740625141579240081
+    second: Gato pixelado corriendo_ spritesheet animado_80
+  - first:
+      213: 548712229843887702
+    second: Gato pixelado corriendo_ spritesheet animado_81
+  - first:
+      213: 8686330447917768058
+    second: Gato pixelado corriendo_ spritesheet animado_82
+  - first:
+      213: 9113172225687038211
+    second: Gato pixelado corriendo_ spritesheet animado_83
+  - first:
+      213: -4940475487436935861
+    second: Gato pixelado corriendo_ spritesheet animado_84
+  - first:
+      213: 8033972357716752406
+    second: Gato pixelado corriendo_ spritesheet animado_85
+  - first:
+      213: 982078520905763484
+    second: Gato pixelado corriendo_ spritesheet animado_86
+  - first:
+      213: -7451451554339299638
+    second: Gato pixelado corriendo_ spritesheet animado_87
+  - first:
+      213: -1910367513430609532
+    second: Gato pixelado corriendo_ spritesheet animado_88
+  - first:
+      213: 1303026764838690467
+    second: Gato pixelado corriendo_ spritesheet animado_89
+  - first:
+      213: -8144921792946935110
+    second: Gato pixelado corriendo_ spritesheet animado_90
+  - first:
+      213: -655370517511852091
+    second: Gato pixelado corriendo_ spritesheet animado_91
+  - first:
+      213: -7751820891460795878
+    second: Gato pixelado corriendo_ spritesheet animado_92
+  - first:
+      213: -4424390130041795328
+    second: Gato pixelado corriendo_ spritesheet animado_93
+  - first:
+      213: 4702696832127054286
+    second: Gato pixelado corriendo_ spritesheet animado_94
+  - first:
+      213: 6446092166584133198
+    second: Gato pixelado corriendo_ spritesheet animado_95
+  - first:
+      213: -925802558374039538
+    second: Gato pixelado corriendo_ spritesheet animado_96
+  - first:
+      213: 8736542970676827292
+    second: Gato pixelado corriendo_ spritesheet animado_97
+  - first:
+      213: 9011348790975903800
+    second: Gato pixelado corriendo_ spritesheet animado_98
+  - first:
+      213: 6709598033401850991
+    second: Gato pixelado corriendo_ spritesheet animado_99
+  - first:
+      213: -3439966427710018977
+    second: Gato pixelado corriendo_ spritesheet animado_100
+  - first:
+      213: -6005302132887433494
+    second: Gato pixelado corriendo_ spritesheet animado_101
+  - first:
+      213: 8479312986051405247
+    second: Gato pixelado corriendo_ spritesheet animado_102
+  - first:
+      213: 4620170223378565960
+    second: Gato pixelado corriendo_ spritesheet animado_103
+  - first:
+      213: -8478378471040865341
+    second: Gato pixelado corriendo_ spritesheet animado_104
+  - first:
+      213: 6710676009918015386
+    second: Gato pixelado corriendo_ spritesheet animado_105
+  - first:
+      213: -574682633328492987
+    second: Gato pixelado corriendo_ spritesheet animado_106
+  - first:
+      213: 5163713475035760637
+    second: Gato pixelado corriendo_ spritesheet animado_107
+  - first:
+      213: 3960095433696062351
+    second: Gato pixelado corriendo_ spritesheet animado_108
+  - first:
+      213: 4452885500462189379
+    second: Gato pixelado corriendo_ spritesheet animado_109
+  - first:
+      213: 3216785239472277734
+    second: Gato pixelado corriendo_ spritesheet animado_110
+  - first:
+      213: -1336689854214181122
+    second: Gato pixelado corriendo_ spritesheet animado_111
+  - first:
+      213: 6108611419650449478
+    second: Gato pixelado corriendo_ spritesheet animado_112
+  - first:
+      213: -5453543348638301625
+    second: Gato pixelado corriendo_ spritesheet animado_113
+  - first:
+      213: 4181827072783681081
+    second: Gato pixelado corriendo_ spritesheet animado_114
+  - first:
+      213: -820398886862106865
+    second: Gato pixelado corriendo_ spritesheet animado_115
+  - first:
+      213: 7598188055065962521
+    second: Gato pixelado corriendo_ spritesheet animado_116
+  - first:
+      213: -3576024603575851676
+    second: Gato pixelado corriendo_ spritesheet animado_117
+  - first:
+      213: -6053939251019016716
+    second: Gato pixelado corriendo_ spritesheet animado_118
+  - first:
+      213: -7839694299209999883
+    second: Gato pixelado corriendo_ spritesheet animado_119
+  - first:
+      213: 5432092731887761009
+    second: Gato pixelado corriendo_ spritesheet animado_120
+  - first:
+      213: 8875975507787398599
+    second: Gato pixelado corriendo_ spritesheet animado_121
+  - first:
+      213: 687313092193810420
+    second: Gato pixelado corriendo_ spritesheet animado_122
+  - first:
+      213: -457224805598121662
+    second: Gato pixelado corriendo_ spritesheet animado_123
+  - first:
+      213: -7784608535737476539
+    second: Gato pixelado corriendo_ spritesheet animado_124
+  - first:
+      213: 7586784315536975306
+    second: Gato pixelado corriendo_ spritesheet animado_125
+  - first:
+      213: -7214865705192199553
+    second: Gato pixelado corriendo_ spritesheet animado_126
+  - first:
+      213: 3432518540919618863
+    second: Gato pixelado corriendo_ spritesheet animado_127
+  - first:
+      213: -1794936963028295116
+    second: Gato pixelado corriendo_ spritesheet animado_128
+  - first:
+      213: -1250902848151779990
+    second: Gato pixelado corriendo_ spritesheet animado_129
+  - first:
+      213: -6313566030260086581
+    second: Gato pixelado corriendo_ spritesheet animado_130
+  - first:
+      213: -6916206361174032991
+    second: Gato pixelado corriendo_ spritesheet animado_131
+  - first:
+      213: 6731324532639251017
+    second: Gato pixelado corriendo_ spritesheet animado_132
+  - first:
+      213: 4329186216581656562
+    second: Gato pixelado corriendo_ spritesheet animado_133
+  - first:
+      213: -2782664409858147893
+    second: Gato pixelado corriendo_ spritesheet animado_134
+  - first:
+      213: -5436897162167515299
+    second: Gato pixelado corriendo_ spritesheet animado_135
+  - first:
+      213: 6863454745058969353
+    second: Gato pixelado corriendo_ spritesheet animado_136
+  - first:
+      213: -1405750685794178098
+    second: Gato pixelado corriendo_ spritesheet animado_137
+  - first:
+      213: -8746203653032186761
+    second: Gato pixelado corriendo_ spritesheet animado_138
+  - first:
+      213: 4394713774396699988
+    second: Gato pixelado corriendo_ spritesheet animado_139
+  - first:
+      213: 2498876282316527120
+    second: Gato pixelado corriendo_ spritesheet animado_140
+  - first:
+      213: 8740005795423627197
+    second: Gato pixelado corriendo_ spritesheet animado_141
+  - first:
+      213: 1609588367843873067
+    second: Gato pixelado corriendo_ spritesheet animado_142
+  - first:
+      213: -7881270225505909449
+    second: Gato pixelado corriendo_ spritesheet animado_143
+  - first:
+      213: 7777363815023117859
+    second: Gato pixelado corriendo_ spritesheet animado_144
+  - first:
+      213: 96759837544460994
+    second: Gato pixelado corriendo_ spritesheet animado_145
+  - first:
+      213: 8313358111705479176
+    second: Gato pixelado corriendo_ spritesheet animado_146
+  - first:
+      213: -1108289910185058687
+    second: Gato pixelado corriendo_ spritesheet animado_147
+  - first:
+      213: -718275457591073385
+    second: Gato pixelado corriendo_ spritesheet animado_148
+  - first:
+      213: -1476757978681502890
+    second: Gato pixelado corriendo_ spritesheet animado_149
+  - first:
+      213: -6403866766621575001
+    second: Gato pixelado corriendo_ spritesheet animado_150
+  - first:
+      213: -1937400825699005770
+    second: Gato pixelado corriendo_ spritesheet animado_151
+  - first:
+      213: -7896167149192230312
+    second: Gato pixelado corriendo_ spritesheet animado_152
+  - first:
+      213: 7693763744511529056
+    second: Gato pixelado corriendo_ spritesheet animado_153
+  - first:
+      213: 6761975302425830012
+    second: Gato pixelado corriendo_ spritesheet animado_154
+  - first:
+      213: -976252604720495757
+    second: Gato pixelado corriendo_ spritesheet animado_155
+  - first:
+      213: -6629481743124865711
+    second: Gato pixelado corriendo_ spritesheet animado_156
+  - first:
+      213: -5138016746637499838
+    second: Gato pixelado corriendo_ spritesheet animado_157
+  - first:
+      213: 5284014712148223578
+    second: Gato pixelado corriendo_ spritesheet animado_158
+  - first:
+      213: -4690041388419471385
+    second: Gato pixelado corriendo_ spritesheet animado_159
+  - first:
+      213: 3612326399842024318
+    second: Gato pixelado corriendo_ spritesheet animado_160
+  - first:
+      213: -3240578669410087754
+    second: Gato pixelado corriendo_ spritesheet animado_161
+  - first:
+      213: -3062871562586878195
+    second: Gato pixelado corriendo_ spritesheet animado_162
+  - first:
+      213: -3374475505228623952
+    second: Gato pixelado corriendo_ spritesheet animado_163
+  - first:
+      213: 854182042655918613
+    second: Gato pixelado corriendo_ spritesheet animado_164
+  - first:
+      213: 1323108528134195285
+    second: Gato pixelado corriendo_ spritesheet animado_165
+  - first:
+      213: 2355989395606360215
+    second: Gato pixelado corriendo_ spritesheet animado_166
+  - first:
+      213: -5805349954339913649
+    second: Gato pixelado corriendo_ spritesheet animado_167
+  - first:
+      213: -89328057877434948
+    second: Gato pixelado corriendo_ spritesheet animado_168
+  - first:
+      213: -4684804055987991216
+    second: Gato pixelado corriendo_ spritesheet animado_169
+  - first:
+      213: -7924867972841092610
+    second: Gato pixelado corriendo_ spritesheet animado_170
+  - first:
+      213: -8243350920277666570
+    second: Gato pixelado corriendo_ spritesheet animado_171
+  - first:
+      213: 1503985907364716048
+    second: Gato pixelado corriendo_ spritesheet animado_172
+  - first:
+      213: -8878534066057090258
+    second: Gato pixelado corriendo_ spritesheet animado_173
+  - first:
+      213: 6468372317851083623
+    second: Gato pixelado corriendo_ spritesheet animado_174
+  - first:
+      213: -2567520531679123893
+    second: Gato pixelado corriendo_ spritesheet animado_175
+  - first:
+      213: 9035722601210277310
+    second: Gato pixelado corriendo_ spritesheet animado_176
+  - first:
+      213: 2742516084552634924
+    second: Gato pixelado corriendo_ spritesheet animado_177
+  - first:
+      213: 5827794246099730123
+    second: Gato pixelado corriendo_ spritesheet animado_178
+  - first:
+      213: -3772636228157613698
+    second: Gato pixelado corriendo_ spritesheet animado_179
+  - first:
+      213: -7084453930951787308
+    second: Gato pixelado corriendo_ spritesheet animado_180
+  - first:
+      213: -7942296342886804556
+    second: Gato pixelado corriendo_ spritesheet animado_181
+  - first:
+      213: -1654456616977575825
+    second: Gato pixelado corriendo_ spritesheet animado_182
+  - first:
+      213: 9061618635781206623
+    second: Gato pixelado corriendo_ spritesheet animado_183
+  - first:
+      213: 7726930366289145933
+    second: Gato pixelado corriendo_ spritesheet animado_184
+  - first:
+      213: -7040816990911656491
+    second: Gato pixelado corriendo_ spritesheet animado_185
+  - first:
+      213: -593776488989798456
+    second: Gato pixelado corriendo_ spritesheet animado_186
+  - first:
+      213: 8755608220284181416
+    second: Gato pixelado corriendo_ spritesheet animado_187
+  - first:
+      213: 1732850442107812526
+    second: Gato pixelado corriendo_ spritesheet animado_188
+  - first:
+      213: 611897761688489841
+    second: Gato pixelado corriendo_ spritesheet animado_189
+  - first:
+      213: 2266777674202375747
+    second: Gato pixelado corriendo_ spritesheet animado_190
+  - first:
+      213: -2402751856400506867
+    second: Gato pixelado corriendo_ spritesheet animado_191
+  - first:
+      213: 9136925581080932630
+    second: Gato pixelado corriendo_ spritesheet animado_192
+  - first:
+      213: -1872722554954365585
+    second: Gato pixelado corriendo_ spritesheet animado_193
+  - first:
+      213: 5135310182177936633
+    second: Gato pixelado corriendo_ spritesheet animado_194
+  - first:
+      213: 3179478310686736896
+    second: Gato pixelado corriendo_ spritesheet animado_195
+  - first:
+      213: -4619117508370099880
+    second: Gato pixelado corriendo_ spritesheet animado_196
+  - first:
+      213: 6818482511898297253
+    second: Gato pixelado corriendo_ spritesheet animado_197
+  - first:
+      213: 201666654953061835
+    second: Gato pixelado corriendo_ spritesheet animado_198
+  - first:
+      213: -7906875338671279723
+    second: Gato pixelado corriendo_ spritesheet animado_199
+  - first:
+      213: -2455927767413487733
+    second: Gato pixelado corriendo_ spritesheet animado_200
+  - first:
+      213: 4168688465690691296
+    second: Gato pixelado corriendo_ spritesheet animado_201
+  - first:
+      213: -1208350776177074394
+    second: Gato pixelado corriendo_ spritesheet animado_202
+  - first:
+      213: -7858155822592678741
+    second: Gato pixelado corriendo_ spritesheet animado_203
+  - first:
+      213: -1655586272744629247
+    second: Gato pixelado corriendo_ spritesheet animado_204
+  - first:
+      213: 5398011471031378684
+    second: Gato pixelado corriendo_ spritesheet animado_205
+  - first:
+      213: 2472333611175582010
+    second: Gato pixelado corriendo_ spritesheet animado_206
+  - first:
+      213: -2303224601629496948
+    second: Gato pixelado corriendo_ spritesheet animado_207
+  - first:
+      213: 56250515230216361
+    second: Gato pixelado corriendo_ spritesheet animado_208
+  - first:
+      213: -3872836686059797190
+    second: Gato pixelado corriendo_ spritesheet animado_209
+  - first:
+      213: -7876280165140289264
+    second: Gato pixelado corriendo_ spritesheet animado_210
+  - first:
+      213: 8191057686402389032
+    second: Gato pixelado corriendo_ spritesheet animado_211
+  - first:
+      213: 1238542730544194709
+    second: Gato pixelado corriendo_ spritesheet animado_212
+  - first:
+      213: 3822755822566673837
+    second: Gato pixelado corriendo_ spritesheet animado_213
+  - first:
+      213: -1538401012085651876
+    second: Gato pixelado corriendo_ spritesheet animado_214
+  - first:
+      213: -260562994416165335
+    second: Gato pixelado corriendo_ spritesheet animado_215
+  - first:
+      213: -7924488048633247679
+    second: Gato pixelado corriendo_ spritesheet animado_216
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gato pixelado corriendo_ spritesheet animado_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 271
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917390aa401a1be60800000000000000
+      internalID: 7976333456454530841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gato pixelado corriendo_ spritesheet animado_1
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 0
+        width: 271
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23045dbc9060a38e0800000000000000
+      internalID: -1713050069116829646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gato pixelado corriendo_ spritesheet animado_2
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 0
+        width: 271
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a87a4bd780dbb5740800000000000000
+      internalID: 5141911243739932554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gato pixelado corriendo_ spritesheet animado_3
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 0
+        width: 271
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b70b71af5c74ed0800000000000000
+      internalID: -2429755796013155480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gato pixelado corriendo_ spritesheet animado_4
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 0
+        width: 271
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086c0cf0d6ab13450800000000000000
+      internalID: 6066835150623262336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gato pixelado corriendo_ spritesheet animado_5
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 0
+        width: 271
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6841b8a2005c010800000000000000
+      internalID: 1208372257740850925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gato pixelado corriendo_ spritesheet animado_6
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 0
+        width: 271
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029552bf6538b28a0800000000000000
+      internalID: -6328820441735145184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gato pixelado corriendo_ spritesheet animado_7
+      rect:
+        serializedVersion: 2
+        x: 1897
+        y: 0
+        width: 271
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664a0eec71de645f0800000000000000
+      internalID: -772669599536602010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bf254560d0194de47986e53d2c7e6b86
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":1.0},"gridSpriteSize":{"x":271.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Gato pixelado corriendo_ spritesheet animado_0: 7976333456454530841
+      Gato pixelado corriendo_ spritesheet animado_1: -1713050069116829646
+      Gato pixelado corriendo_ spritesheet animado_2: 5141911243739932554
+      Gato pixelado corriendo_ spritesheet animado_3: -2429755796013155480
+      Gato pixelado corriendo_ spritesheet animado_4: 6066835150623262336
+      Gato pixelado corriendo_ spritesheet animado_5: 1208372257740850925
+      Gato pixelado corriendo_ spritesheet animado_6: -6328820441735145184
+      Gato pixelado corriendo_ spritesheet animado_7: -772669599536602010
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
