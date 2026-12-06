@@ -36,10 +36,10 @@ AnimatorStateMachine:
   m_ChildStates:
   - serializedVersion: 1
     m_State: {fileID: 8877209587402010348}
-    m_Position: {x: 200, y: 0, z: 0}
+    m_Position: {x: 400, y: 110, z: 0}
   - serializedVersion: 1
     m_State: {fileID: 3668794360757750628}
-    m_Position: {x: 45.34012, y: 232.18567, z: 0}
+    m_Position: {x: 200, y: 190, z: 0}
   m_ChildStateMachines: []
   m_AnyStateTransitions: []
   m_EntryTransitions: []
@@ -139,7 +139,7 @@ AnimatorState:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Polvoron_Run
-  m_Speed: 0.5
+  m_Speed: 1
   m_CycleOffset: 0
   m_Transitions:
   - {fileID: -5670967076798269408}
@@ -152,7 +152,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 7400000, guid: f243314c956bca745af33ef63222e337, type: 2}
+  m_Motion: {fileID: 7400000, guid: 6a44ae6ce467450fa689b6a59c717c30, type: 2}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
