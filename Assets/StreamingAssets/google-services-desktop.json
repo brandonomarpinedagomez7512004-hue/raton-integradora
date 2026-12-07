@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "212911170297",
+    "project_id": "operacion-quesito",
+    "storage_bucket": "operacion-quesito.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:212911170297:android:1cb40a91f7bf09afcaf828",
+        "android_client_info": {
+          "package_name": "com.utm.operacionquesito"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3RqBUc2xZtski5wujhIjlxa25btrXN3Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
