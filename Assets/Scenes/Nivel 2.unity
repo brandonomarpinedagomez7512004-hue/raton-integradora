@@ -1778,6 +1778,68 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
   m_PrefabInstance: {fileID: 353302810}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &357717281
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1796430682}
+    m_Modifications:
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 363.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077182364459536276, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_Name
+      value: Queso (31)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+--- !u!4 &357717282 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+  m_PrefabInstance: {fileID: 357717281}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &379979446
 GameObject:
   m_ObjectHideFlags: 0
@@ -2002,7 +2064,7 @@ Transform:
   m_GameObject: {fileID: 392821484}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 8.979736, y: 2.0000005, z: -10}
+  m_LocalPosition: {x: 3.0899403, y: 2.0000005, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3268,11 +3330,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 281.5
+      value: 362.4
       objectReference: {fileID: 0}
     - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 5.7
+      value: 3.5
       objectReference: {fileID: 0}
     - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
       propertyPath: m_LocalPosition.z
@@ -4964,6 +5026,121 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 2.306694, y: 0.9971094}
   m_EdgeRadius: 0
+--- !u!1 &1022864616
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1022864618}
+  - component: {fileID: 1022864617}
+  - component: {fileID: 1022864619}
+  m_Layer: 0
+  m_Name: PolvoronSprite
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!212 &1022864617
+SpriteRenderer:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1022864616}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 5164103401072942420, guid: 794a26b1de47da543ba2c83d4d66e047, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
+--- !u!4 &1022864618
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1022864616}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -0.73, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1538319484}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &1022864619
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1022864616}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 3276fcb04a3cbe048ace62cf73688927, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1053393758
 GameObject:
   m_ObjectHideFlags: 0
@@ -5129,7 +5306,7 @@ GameObject:
   - component: {fileID: 1067491677}
   - component: {fileID: 1067491676}
   m_Layer: 0
-  m_Name: bg_forest_0
+  m_Name: bg_castle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5184,7 +5361,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: -1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 3301354838493240256, guid: 0db578c6e20923d4b96a59a66394c228, type: 3}
+  m_Sprite: {fileID: 42300203981107246, guid: 08802d411ac08a14db1348bbb3e8b834, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -5205,7 +5382,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0.0302, y: -0.0138, z: 10}
-  m_LocalScale: {x: 13, y: 12.3, z: 1}
+  m_LocalScale: {x: 2, y: 3, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 392821488}
@@ -6191,14 +6368,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.1190814, g: 0.8256378, b: 0.8415094, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: -2279104019580099150, guid: 7efa31c77c0a9db4f863414657622f5c, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -6250,7 +6427,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.VisualScripting.Flow::Unity.VisualScripting.ScriptMachine
   _data:
-    _json: '{"nest":{"source":"Embed","macro":null,"embed":{"variables":{"Kind":"Flow","collection":{"$content":[],"$version":"A"},"$version":"A"},"controlInputDefinitions":[],"controlOutputDefinitions":[],"valueInputDefinitions":[],"valueOutputDefinitions":[],"title":null,"summary":null,"pan":{"x":273.9682,"y":833.1251},"zoom":0.3,"elements":[{"coroutine":false,"defaultValues":{"target":null},"position":{"x":-97.0,"y":-474.0},"guid":"826e7513-8c64-45d1-9687-76453c0c4411","$version":"A","$type":"Unity.VisualScripting.OnTriggerEnter2D","$id":"10"},{"specifyFallback":false,"kind":"Object","defaultValues":{"name":{"$content":"isChasing","$type":"System.String"},"object":null},"position":{"x":239.0,"y":961.0},"guid":"24938ba6-9cfd-4a9c-b9a3-ff8c8e645f59","$version":"A","$type":"Unity.VisualScripting.GetVariable","$id":"12"},{"defaultValues":{},"position":{"x":452.0,"y":1031.0},"guid":"47afb97e-016f-49b5-be82-a3cd3ef032d1","$version":"A","$type":"Unity.VisualScripting.SelectUnit","$id":"14"},{"chainable":false,"parameterNames":["value","min","max"],"member":{"name":"Clamp","parameterTypes":["System.Single","System.Single","System.Single"],"targetType":"UnityEngine.Mathf","targetTypeName":"UnityEngine.Mathf","$version":"A"},"defaultValues":{"%value":{"$content":0.0,"$type":"System.Single"},"%min":{"$content":0.0,"$type":"System.Single"},"%max":{"$content":0.0,"$type":"System.Single"}},"position":{"x":829.0,"y":1028.0},"guid":"e22dfe88-b1af-471d-b716-60761e0339c0","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"16"},{"specifyFallback":false,"kind":"Object","defaultValues":{"name":{"$content":"minX","$type":"System.String"},"object":null},"position":{"x":619.0,"y":980.0},"guid":"efe22850-e163-45a2-aa9c-b615d3847509","$version":"A","$type":"Unity.VisualScripting.GetVariable","$id":"20"},{"numeric":true,"defaultValues":{"b":{"$content":0.0,"$type":"System.Single"}},"position":{"x":1010.0,"y":566.0},"guid":"39daa7a4-4d9c-44d7-a724-a4e4f6ec161f","$version":"A","$type":"Unity.VisualScripting.Less","$id":"22"},{"defaultValues":{},"position":{"x":546.0,"y":-472.0},"guid":"e36e4f46-6ee9-472d-bac2-3cea029cc9a3","$version":"A","$type":"Unity.VisualScripting.If","$id":"24"},{"member":{"name":"gameObject","parameterTypes":null,"targetType":"UnityEngine.GameObject","targetTypeName":"UnityEngine.GameObject","$version":"A"},"defaultValues":{"target":null},"position":{"x":119.0,"y":-349.0},"guid":"573aa586-33ac-4eab-958a-cf3e57ed3fbc","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"26"},{"specifyFallback":false,"kind":"Object","defaultValues":{"name":{"$content":"maxX","$type":"System.String"},"object":null},"position":{"x":622.0,"y":1115.0},"guid":"8d073786-e74a-465c-bdd3-ee3a460f3509","$version":"A","$type":"Unity.VisualScripting.GetVariable","$id":"29"},{"argumentCount":0,"defaultValues":{"name":{"$content":"LostLife","$type":"System.String"},"target":null},"position":{"x":700.0,"y":-490.0},"guid":"2df71afd-6050-4721-b27f-36aa6f668f36","$version":"A","$type":"Unity.VisualScripting.TriggerCustomEvent","$id":"31"},{"chainable":false,"parameterNames":["tag"],"member":{"name":"CompareTag","parameterTypes":["System.String"],"targetType":"UnityEngine.GameObject","targetTypeName":"UnityEngine.GameObject","$version":"A"},"defaultValues":{"target":null,"%tag":{"$content":"Player","$type":"System.String"}},"position":{"x":397.0,"y":-289.0},"guid":"6daf95a8-66f4-4598-9d32-45f727624b88","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"33"},{"member":{"name":"position","parameterTypes":null,"targetType":"UnityEngine.Transform","targetTypeName":"UnityEngine.Transform","$version":"A"},"defaultValues":{"target":null},"position":{"x":335.0,"y":342.0},"guid":"eb7ea0c0-876d-45fc-ab1c-06e322e15994","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"37"},{"specifyFallback":false,"kind":"Object","defaultValues":{"name":{"$content":"loseRange","$type":"System.String"},"object":null},"position":{"x":246.0,"y":1104.0},"guid":"290d103f-f692-4477-b7c7-2df28350241f","$version":"A","$type":"Unity.VisualScripting.GetVariable","$id":"40"},{"coroutine":false,"defaultValues":{},"position":{"x":-141.0,"y":342.0},"guid":"a32c68f1-c6ad-4895-84e1-89e057830dfe","$version":"A","$type":"Unity.VisualScripting.Update","$id":"42"},{"kind":"Object","defaultValues":{"name":{"$content":"isChasing","$type":"System.String"},"object":null},"position":{"x":336.0,"y":109.0},"guid":"d1fdcde8-635b-4ad9-9ccc-d9389d81a313","$version":"A","$type":"Unity.VisualScripting.SetVariable","$id":"44"},{"chainable":false,"parameterNames":["a","b"],"member":{"name":"Distance","parameterTypes":["UnityEngine.Vector2","UnityEngine.Vector2"],"targetType":"UnityEngine.Vector2","targetTypeName":"UnityEngine.Vector2","$version":"A"},"defaultValues":{"%a":{"x":0.0,"y":0.0,"$type":"UnityEngine.Vector2"},"%b":{"x":0.0,"y":0.0,"$type":"UnityEngine.Vector2"}},"position":{"x":386.0,"y":469.0},"guid":"62eb4f3d-d33c-436f-9189-f5e07974908c","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"46"},{"numeric":true,"defaultValues":{"b":{"$content":0.0,"$type":"System.Single"}},"position":{"x":710.0,"y":456.0},"guid":"f4c89be9-06a8-495f-a87e-3f56d7de840a","$version":"A","$type":"Unity.VisualScripting.Less","$id":"50"},{"defaultValues":{},"position":{"x":527.0,"y":279.0},"guid":"2b86d344-64b6-4757-8bf7-9e4e7dd5ad78","$version":"A","$type":"Unity.VisualScripting.If","$id":"52"},{"chainable":false,"member":{"name":"flipX","parameterTypes":null,"targetType":"UnityEngine.SpriteRenderer","targetTypeName":"UnityEngine.SpriteRenderer","$version":"A"},"defaultValues":{"target":{"$content":0,"$type":"UnityEngine.Object"},"input":{"$content":false,"$type":"System.Boolean"}},"position":{"x":1246.0,"y":468.0},"guid":"6bc422b1-e191-4221-931a-55139eda977f","$version":"A","$type":"Unity.VisualScripting.SetMember","$id":"54"},{"type":"System.Single","value":{"$content":6.0,"$type":"System.Single"},"defaultValues":{},"position":{"x":547.0,"y":529.0},"guid":"0863e310-71ae-448b-8dbb-8567e9d4c506","$version":"A","$type":"Unity.VisualScripting.Literal","$id":"57"},{"defaultValues":{},"position":{"x":624.0,"y":772.0},"guid":"20b77813-055b-4191-868b-6461d9b85cb9","$version":"A","$type":"Unity.VisualScripting.GenericMultiply","$id":"59"},{"chainable":false,"parameterNames":["name","value"],"member":{"name":"SetBool","parameterTypes":["System.String","System.Boolean"],"targetType":"UnityEngine.Animator","targetTypeName":"UnityEngine.Animator","$version":"A"},"defaultValues":{"target":{"$content":1,"$type":"UnityEngine.Object"},"%name":{"$content":"IsRunning","$type":"System.String"},"%value":{"$content":false,"$type":"System.Boolean"}},"position":{"x":869.0,"y":390.0},"guid":"f0bee525-b514-43f7-8726-01ae5d62f731","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"61"},{"member":{"name":"deltaTime","parameterTypes":null,"targetType":"UnityEngine.Time","targetTypeName":"UnityEngine.Time","$version":"A"},"defaultValues":{},"position":{"x":421.0,"y":831.0},"guid":"87528beb-2828-4acd-8ede-847ec9039472","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"65"},{"member":{"name":"x","parameterTypes":null,"targetType":"UnityEngine.Vector3","targetTypeName":"UnityEngine.Vector3","$version":"A"},"defaultValues":{"target":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"}},"position":{"x":682.0,"y":349.0},"guid":"68fa89f9-ef17-475f-b998-810e30174ab9","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"68"},{"member":{"name":"y","parameterTypes":null,"targetType":"UnityEngine.Vector3","targetTypeName":"UnityEngine.Vector3","$version":"A"},"defaultValues":{"target":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"}},"position":{"x":265.0,"y":744.0},"guid":"394d06b1-13f0-442c-acc6-f043621b14e3","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"71"},{"chainable":false,"member":{"name":"position","parameterTypes":null,"targetType":"UnityEngine.Transform","targetTypeName":"UnityEngine.Transform","$version":"A"},"defaultValues":{"target":null,"input":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"}},"position":{"x":1104.0,"y":735.0},"guid":"54f2fa3e-5f39-417f-8f4f-86d975c6030d","$version":"A","$type":"Unity.VisualScripting.SetMember","$id":"74"},{"chainable":false,"parameterNames":["x","y","z"],"member":{"name":".ctor","parameterTypes":["System.Single","System.Single","System.Single"],"targetType":"UnityEngine.Vector3","targetTypeName":"UnityEngine.Vector3","$version":"A"},"defaultValues":{"%x":{"$content":0.0,"$type":"System.Single"},"%y":{"$content":0.0,"$type":"System.Single"},"%z":{"$content":0.0,"$type":"System.Single"}},"position":{"x":954.0,"y":867.0},"guid":"4dfead2f-4c8f-47e6-82eb-3a5dc079fdd2","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"77"},{"chainable":false,"parameterNames":["current","target","maxDelta"],"member":{"name":"MoveTowards","parameterTypes":["System.Single","System.Single","System.Single"],"targetType":"UnityEngine.Mathf","targetTypeName":"UnityEngine.Mathf","$version":"A"},"defaultValues":{"%current":{"$content":0.0,"$type":"System.Single"},"%target":{"$content":0.0,"$type":"System.Single"},"%maxDelta":{"$content":0.0,"$type":"System.Single"}},"position":{"x":785.0,"y":674.0},"guid":"da64a0fb-4ed2-448b-be91-ae6e82bd65b2","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"81"},{"member":{"name":"position","parameterTypes":null,"targetType":"UnityEngine.Transform","targetTypeName":"UnityEngine.Transform","$version":"A"},"defaultValues":{"target":null},"position":{"x":92.0,"y":503.0},"guid":"83ca0919-db04-4e6b-8c37-0e49e5eec2c5","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"85"},{"member":{"name":"z","parameterTypes":null,"targetType":"UnityEngine.Vector3","targetTypeName":"UnityEngine.Vector3","$version":"A"},"defaultValues":{"target":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"}},"position":{"x":257.0,"y":847.0},"guid":"4de6c986-e2cc-4bc0-82e2-c25d8c850520","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"88"},{"type":"System.Single","value":{"$content":4.0,"$type":"System.Single"},"defaultValues":{},"position":{"x":443.0,"y":711.0},"guid":"a007a81b-f06d-41f5-90c2-82f5085ea563","$version":"A","$type":"Unity.VisualScripting.Literal","$id":"91"},{"chainable":false,"parameterNames":["name","value"],"member":{"name":"SetBool","parameterTypes":["System.String","System.Boolean"],"targetType":"UnityEngine.Animator","targetTypeName":"UnityEngine.Animator","$version":"A"},"defaultValues":{"target":{"$content":2,"$type":"UnityEngine.Object"},"%name":{"$content":"IsRunning","$type":"System.String"},"%value":{"$content":true,"$type":"System.Boolean"}},"position":{"x":860.0,"y":213.0},"guid":"aee6b5e8-5dae-43c6-87f6-6184277d24ce","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"93"},{"member":{"name":"x","parameterTypes":null,"targetType":"UnityEngine.Vector3","targetTypeName":"UnityEngine.Vector3","$version":"A"},"defaultValues":{"target":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"}},"position":{"x":252.0,"y":625.0},"guid":"77cd3c5e-7a06-4ec2-9d07-547d22f17f72","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"97"},{"chainable":false,"parameterNames":["tag"],"member":{"name":"FindGameObjectWithTag","parameterTypes":["System.String"],"targetType":"UnityEngine.GameObject","targetTypeName":"UnityEngine.GameObject","$version":"A"},"defaultValues":{"%tag":{"$content":"Player","$type":"System.String"}},"position":{"x":65.0,"y":337.0},"guid":"ff55a182-23d9-492b-b5fc-5a1f5ca10fe3","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"100"},{"sourceUnit":{"$ref":"93"},"sourceKey":"exit","destinationUnit":{"$ref":"74"},"destinationKey":"assign","guid":"37d49938-f33e-4430-bd29-35ec361b206d","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"24"},"sourceKey":"ifTrue","destinationUnit":{"$ref":"31"},"destinationKey":"enter","guid":"aeb4c034-9047-49f1-86b7-bf0f814ca2e2","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"42"},"sourceKey":"trigger","destinationUnit":{"$ref":"100"},"destinationKey":"enter","guid":"ecab2180-6223-4f9c-8ce7-c9e0bd7f62cb","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"52"},"sourceKey":"ifFalse","destinationUnit":{"$ref":"61"},"destinationKey":"enter","guid":"081c9bd8-a0c7-4722-8b9c-8a75515a982c","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"44"},"sourceKey":"assigned","destinationUnit":{"$ref":"52"},"destinationKey":"enter","guid":"ba579f39-4ad9-43cd-ad5e-f8e467ac589d","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"52"},"sourceKey":"ifTrue","destinationUnit":{"$ref":"93"},"destinationKey":"enter","guid":"a7927a9c-82f3-4b2b-b534-4f1d0a5ba2e0","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"74"},"sourceKey":"assigned","destinationUnit":{"$ref":"54"},"destinationKey":"assign","guid":"38f78bee-590f-4d60-9c43-6d51285a97ac","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"10"},"sourceKey":"trigger","destinationUnit":{"$ref":"24"},"destinationKey":"enter","guid":"c3faf21c-6c85-4ec0-b62f-0abce7d109db","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"100"},"sourceKey":"exit","destinationUnit":{"$ref":"44"},"destinationKey":"assign","guid":"c709ab9f-f082-46e6-b2d1-bc725a956515","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"44"},"sourceKey":"output","destinationUnit":{"$ref":"52"},"destinationKey":"condition","guid":"9ba32b95-bae8-4ca4-9df2-1e0e0d450900","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"68"},"sourceKey":"value","destinationUnit":{"$ref":"22"},"destinationKey":"a","guid":"e441f8b0-9971-4a57-8360-944fa00b378a","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"40"},"sourceKey":"value","destinationUnit":{"$ref":"14"},"destinationKey":"ifTrue","guid":"92a7f0d4-6682-471a-aa31-01f3c32a2244","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"16"},"sourceKey":"result","destinationUnit":{"$ref":"77"},"destinationKey":"%x","guid":"5b74b3d1-b22a-4dbc-83f7-542d49f1e296","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"46"},"sourceKey":"result","destinationUnit":{"$ref":"50"},"destinationKey":"a","guid":"eb34b2b6-e48d-4778-98e8-2590cfb1fcad","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"26"},"sourceKey":"value","destinationUnit":{"$ref":"33"},"destinationKey":"target","guid":"d6309e08-9674-457f-832a-e36d3b166d53","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"33"},"sourceKey":"result","destinationUnit":{"$ref":"24"},"destinationKey":"condition","guid":"f3576d56-f472-4923-8944-968aabee9287","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"37"},"sourceKey":"value","destinationUnit":{"$ref":"68"},"destinationKey":"target","guid":"581f8a13-27d3-4463-9a08-6b66156328c4","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"22"},"sourceKey":"comparison","destinationUnit":{"$ref":"54"},"destinationKey":"input","guid":"ad325e8b-8725-44a7-b2ac-95d736af98ef","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"65"},"sourceKey":"value","destinationUnit":{"$ref":"59"},"destinationKey":"b","guid":"c89fd3b5-d548-4cd0-897a-46416d84d0ce","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"85"},"sourceKey":"value","destinationUnit":{"$ref":"46"},"destinationKey":"%b","guid":"e2db6c06-207c-43c2-a314-2d7aed347870","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"71"},"sourceKey":"value","destinationUnit":{"$ref":"77"},"destinationKey":"%y","guid":"2c089618-5961-403c-a3fc-6a981a69b3e9","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"100"},"sourceKey":"result","destinationUnit":{"$ref":"37"},"destinationKey":"target","guid":"5ef56152-d309-485b-bd33-b40e8cbfd0c7","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"10"},"sourceKey":"collider","destinationUnit":{"$ref":"26"},"destinationKey":"target","guid":"e6006b86-ed47-43c5-bb5b-596e300d3b1b","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"59"},"sourceKey":"product","destinationUnit":{"$ref":"81"},"destinationKey":"%maxDelta","guid":"2b216fa7-b051-4136-b848-83ee7ad32416","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"26"},"sourceKey":"value","destinationUnit":{"$ref":"31"},"destinationKey":"target","guid":"bb501640-7888-424a-ab3d-bca536d9e70b","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"12"},"sourceKey":"value","destinationUnit":{"$ref":"14"},"destinationKey":"condition","guid":"16c61886-4749-4bca-b27f-46c04ea9a838","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"81"},"sourceKey":"result","destinationUnit":{"$ref":"16"},"destinationKey":"%value","guid":"5384ceb3-09e2-48d6-b7fa-5913bddee2c1","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"88"},"sourceKey":"value","destinationUnit":{"$ref":"77"},"destinationKey":"%z","guid":"70d8f2be-aa3b-4fed-afb4-e78b49101e85","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"85"},"sourceKey":"value","destinationUnit":{"$ref":"97"},"destinationKey":"target","guid":"0128ff98-f513-497f-ba8a-bca5f13fdaa3","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"97"},"sourceKey":"value","destinationUnit":{"$ref":"22"},"destinationKey":"b","guid":"15f7228f-af5a-44e0-8f87-389a9f308f35","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"85"},"sourceKey":"value","destinationUnit":{"$ref":"88"},"destinationKey":"target","guid":"9c8c6434-b8d0-43b0-ad90-0f6858c83cfb","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"77"},"sourceKey":"result","destinationUnit":{"$ref":"74"},"destinationKey":"input","guid":"1cb5ca93-36fd-4f34-9a37-ca1b348270c2","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"50"},"sourceKey":"comparison","destinationUnit":{"$ref":"44"},"destinationKey":"input","guid":"c5df0b36-e609-45f2-a605-928f5ccecb74","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"97"},"sourceKey":"value","destinationUnit":{"$ref":"81"},"destinationKey":"%current","guid":"e9c079ff-0fba-452d-aab6-0bac21afe942","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"91"},"sourceKey":"output","destinationUnit":{"$ref":"59"},"destinationKey":"a","guid":"19ffc199-23d3-4320-afc7-6dc7ad8f76a5","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"20"},"sourceKey":"value","destinationUnit":{"$ref":"16"},"destinationKey":"%min","guid":"7a37763f-a614-4fa2-a987-a8cff15b0d58","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"85"},"sourceKey":"value","destinationUnit":{"$ref":"71"},"destinationKey":"target","guid":"ce42a641-b075-4604-8851-7178a213faf1","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"37"},"sourceKey":"value","destinationUnit":{"$ref":"46"},"destinationKey":"%a","guid":"fb0a6675-3e58-46e8-b69d-586aba684ca3","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"68"},"sourceKey":"value","destinationUnit":{"$ref":"81"},"destinationKey":"%target","guid":"d926401c-8077-4229-b194-a91a5d0c4f1b","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"14"},"sourceKey":"selection","destinationUnit":{"$ref":"50"},"destinationKey":"b","guid":"6cf9afc0-c45b-4412-b538-eb85b6104138","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"57"},"sourceKey":"output","destinationUnit":{"$ref":"14"},"destinationKey":"ifFalse","guid":"85aa4556-77ec-4ab9-b6e0-208ecc9b4529","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"29"},"sourceKey":"value","destinationUnit":{"$ref":"16"},"destinationKey":"%max","guid":"4def9804-b833-45e5-afb8-013c64713685","$type":"Unity.VisualScripting.ValueConnection"},{"position":{"xMin":-119.0,"yMin":-548.0,"xMax":897.0,"yMax":-96.0},"label":"Quita vidas ","comment":null,"color":{"r":0.0,"g":0.0,"b":0.0,"a":1.0},"guid":"21f011f4-7ea5-4c74-8a56-c1aa4caaae4d","$version":"A","$type":"Unity.VisualScripting.GraphGroup"},{"position":{"xMin":-239.3333,"yMin":48.99998,"xMax":1523.334,"yMax":1412.667},"label":"Polvoron persigue y ataca ","comment":null,"color":{"r":1.0,"g":0.0,"b":0.0,"a":1.0},"guid":"1c97c840-3e38-45ca-b82e-3c3e416240d6","$version":"A","$type":"Unity.VisualScripting.GraphGroup"}],"$version":"A"}}}'
+    _json: '{"nest":{"source":"Embed","macro":null,"embed":{"variables":{"Kind":"Flow","collection":{"$content":[],"$version":"A"},"$version":"A"},"controlInputDefinitions":[],"controlOutputDefinitions":[],"valueInputDefinitions":[],"valueOutputDefinitions":[],"title":null,"summary":null,"pan":{"x":273.9682,"y":833.1251},"zoom":0.3,"elements":[{"coroutine":false,"defaultValues":{"target":null},"position":{"x":-97.0,"y":-474.0},"guid":"826e7513-8c64-45d1-9687-76453c0c4411","$version":"A","$type":"Unity.VisualScripting.OnTriggerEnter2D","$id":"10"},{"chainable":false,"parameterNames":["a","b"],"member":{"name":"Distance","parameterTypes":["UnityEngine.Vector2","UnityEngine.Vector2"],"targetType":"UnityEngine.Vector2","targetTypeName":"UnityEngine.Vector2","$version":"A"},"defaultValues":{"%a":{"x":0.0,"y":0.0,"$type":"UnityEngine.Vector2"},"%b":{"x":0.0,"y":0.0,"$type":"UnityEngine.Vector2"}},"position":{"x":386.0,"y":469.0},"guid":"62eb4f3d-d33c-436f-9189-f5e07974908c","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"12"},{"specifyFallback":false,"kind":"Object","defaultValues":{"name":{"$content":"isChasing","$type":"System.String"},"object":null},"position":{"x":239.0,"y":961.0},"guid":"24938ba6-9cfd-4a9c-b9a3-ff8c8e645f59","$version":"A","$type":"Unity.VisualScripting.GetVariable","$id":"16"},{"defaultValues":{},"position":{"x":452.0,"y":1031.0},"guid":"47afb97e-016f-49b5-be82-a3cd3ef032d1","$version":"A","$type":"Unity.VisualScripting.SelectUnit","$id":"18"},{"defaultValues":{},"position":{"x":546.0,"y":-472.0},"guid":"e36e4f46-6ee9-472d-bac2-3cea029cc9a3","$version":"A","$type":"Unity.VisualScripting.If","$id":"20"},{"chainable":false,"parameterNames":["value","min","max"],"member":{"name":"Clamp","parameterTypes":["System.Single","System.Single","System.Single"],"targetType":"UnityEngine.Mathf","targetTypeName":"UnityEngine.Mathf","$version":"A"},"defaultValues":{"%value":{"$content":0.0,"$type":"System.Single"},"%min":{"$content":0.0,"$type":"System.Single"},"%max":{"$content":0.0,"$type":"System.Single"}},"position":{"x":829.0,"y":1028.0},"guid":"e22dfe88-b1af-471d-b716-60761e0339c0","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"22"},{"specifyFallback":false,"kind":"Object","defaultValues":{"name":{"$content":"minX","$type":"System.String"},"object":null},"position":{"x":619.0,"y":980.0},"guid":"efe22850-e163-45a2-aa9c-b615d3847509","$version":"A","$type":"Unity.VisualScripting.GetVariable","$id":"26"},{"numeric":true,"defaultValues":{"b":{"$content":0.0,"$type":"System.Single"}},"position":{"x":1010.0,"y":566.0},"guid":"39daa7a4-4d9c-44d7-a724-a4e4f6ec161f","$version":"A","$type":"Unity.VisualScripting.Less","$id":"28"},{"chainable":false,"parameterNames":["tag"],"member":{"name":"CompareTag","parameterTypes":["System.String"],"targetType":"UnityEngine.GameObject","targetTypeName":"UnityEngine.GameObject","$version":"A"},"defaultValues":{"target":null,"%tag":{"$content":"Player","$type":"System.String"}},"position":{"x":397.0,"y":-289.0},"guid":"6daf95a8-66f4-4598-9d32-45f727624b88","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"30"},{"member":{"name":"gameObject","parameterTypes":null,"targetType":"UnityEngine.GameObject","targetTypeName":"UnityEngine.GameObject","$version":"A"},"defaultValues":{"target":null},"position":{"x":119.0,"y":-349.0},"guid":"573aa586-33ac-4eab-958a-cf3e57ed3fbc","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"34"},{"specifyFallback":false,"kind":"Object","defaultValues":{"name":{"$content":"loseRange","$type":"System.String"},"object":null},"position":{"x":246.0,"y":1104.0},"guid":"290d103f-f692-4477-b7c7-2df28350241f","$version":"A","$type":"Unity.VisualScripting.GetVariable","$id":"37"},{"argumentCount":0,"defaultValues":{"name":{"$content":"LostLife","$type":"System.String"},"target":null},"position":{"x":700.0,"y":-490.0},"guid":"2df71afd-6050-4721-b27f-36aa6f668f36","$version":"A","$type":"Unity.VisualScripting.TriggerCustomEvent","$id":"39"},{"kind":"Object","defaultValues":{"name":{"$content":"isChasing","$type":"System.String"},"object":null},"position":{"x":336.0,"y":109.0},"guid":"d1fdcde8-635b-4ad9-9ccc-d9389d81a313","$version":"A","$type":"Unity.VisualScripting.SetVariable","$id":"41"},{"member":{"name":"position","parameterTypes":null,"targetType":"UnityEngine.Transform","targetTypeName":"UnityEngine.Transform","$version":"A"},"defaultValues":{"target":null},"position":{"x":335.0,"y":342.0},"guid":"eb7ea0c0-876d-45fc-ab1c-06e322e15994","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"43"},{"specifyFallback":false,"kind":"Object","defaultValues":{"name":{"$content":"maxX","$type":"System.String"},"object":null},"position":{"x":622.0,"y":1115.0},"guid":"8d073786-e74a-465c-bdd3-ee3a460f3509","$version":"A","$type":"Unity.VisualScripting.GetVariable","$id":"46"},{"coroutine":false,"defaultValues":{},"position":{"x":-141.0,"y":342.0},"guid":"a32c68f1-c6ad-4895-84e1-89e057830dfe","$version":"A","$type":"Unity.VisualScripting.Update","$id":"48"},{"chainable":false,"member":{"name":"flipX","parameterTypes":null,"targetType":"UnityEngine.SpriteRenderer","targetTypeName":"UnityEngine.SpriteRenderer","$version":"A"},"defaultValues":{"target":{"$content":0,"$type":"UnityEngine.Object"},"input":{"$content":false,"$type":"System.Boolean"}},"position":{"x":1246.0,"y":468.0},"guid":"6bc422b1-e191-4221-931a-55139eda977f","$version":"A","$type":"Unity.VisualScripting.SetMember","$id":"50"},{"numeric":true,"defaultValues":{"b":{"$content":0.0,"$type":"System.Single"}},"position":{"x":710.0,"y":456.0},"guid":"f4c89be9-06a8-495f-a87e-3f56d7de840a","$version":"A","$type":"Unity.VisualScripting.Less","$id":"53"},{"defaultValues":{},"position":{"x":527.0,"y":279.0},"guid":"2b86d344-64b6-4757-8bf7-9e4e7dd5ad78","$version":"A","$type":"Unity.VisualScripting.If","$id":"55"},{"member":{"name":"x","parameterTypes":null,"targetType":"UnityEngine.Vector3","targetTypeName":"UnityEngine.Vector3","$version":"A"},"defaultValues":{"target":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"}},"position":{"x":252.0,"y":625.0},"guid":"77cd3c5e-7a06-4ec2-9d07-547d22f17f72","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"57"},{"type":"System.Single","value":{"$content":6.0,"$type":"System.Single"},"defaultValues":{},"position":{"x":547.0,"y":529.0},"guid":"0863e310-71ae-448b-8dbb-8567e9d4c506","$version":"A","$type":"Unity.VisualScripting.Literal","$id":"60"},{"defaultValues":{},"position":{"x":624.0,"y":772.0},"guid":"20b77813-055b-4191-868b-6461d9b85cb9","$version":"A","$type":"Unity.VisualScripting.GenericMultiply","$id":"62"},{"chainable":false,"parameterNames":["name","value"],"member":{"name":"SetBool","parameterTypes":["System.String","System.Boolean"],"targetType":"UnityEngine.Animator","targetTypeName":"UnityEngine.Animator","$version":"A"},"defaultValues":{"target":{"$content":1,"$type":"UnityEngine.Object"},"%name":{"$content":"IsRunning","$type":"System.String"},"%value":{"$content":false,"$type":"System.Boolean"}},"position":{"x":869.0,"y":390.0},"guid":"f0bee525-b514-43f7-8726-01ae5d62f731","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"64"},{"chainable":false,"member":{"name":"position","parameterTypes":null,"targetType":"UnityEngine.Transform","targetTypeName":"UnityEngine.Transform","$version":"A"},"defaultValues":{"target":null,"input":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"}},"position":{"x":1104.0,"y":735.0},"guid":"54f2fa3e-5f39-417f-8f4f-86d975c6030d","$version":"A","$type":"Unity.VisualScripting.SetMember","$id":"68"},{"member":{"name":"deltaTime","parameterTypes":null,"targetType":"UnityEngine.Time","targetTypeName":"UnityEngine.Time","$version":"A"},"defaultValues":{},"position":{"x":421.0,"y":831.0},"guid":"87528beb-2828-4acd-8ede-847ec9039472","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"71"},{"member":{"name":"x","parameterTypes":null,"targetType":"UnityEngine.Vector3","targetTypeName":"UnityEngine.Vector3","$version":"A"},"defaultValues":{"target":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"}},"position":{"x":682.0,"y":349.0},"guid":"68fa89f9-ef17-475f-b998-810e30174ab9","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"74"},{"member":{"name":"y","parameterTypes":null,"targetType":"UnityEngine.Vector3","targetTypeName":"UnityEngine.Vector3","$version":"A"},"defaultValues":{"target":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"}},"position":{"x":265.0,"y":744.0},"guid":"394d06b1-13f0-442c-acc6-f043621b14e3","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"77"},{"member":{"name":"z","parameterTypes":null,"targetType":"UnityEngine.Vector3","targetTypeName":"UnityEngine.Vector3","$version":"A"},"defaultValues":{"target":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"}},"position":{"x":257.0,"y":847.0},"guid":"4de6c986-e2cc-4bc0-82e2-c25d8c850520","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"80"},{"chainable":false,"parameterNames":["x","y","z"],"member":{"name":".ctor","parameterTypes":["System.Single","System.Single","System.Single"],"targetType":"UnityEngine.Vector3","targetTypeName":"UnityEngine.Vector3","$version":"A"},"defaultValues":{"%x":{"$content":0.0,"$type":"System.Single"},"%y":{"$content":0.0,"$type":"System.Single"},"%z":{"$content":0.0,"$type":"System.Single"}},"position":{"x":954.0,"y":867.0},"guid":"4dfead2f-4c8f-47e6-82eb-3a5dc079fdd2","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"83"},{"chainable":false,"parameterNames":["name","value"],"member":{"name":"SetBool","parameterTypes":["System.String","System.Boolean"],"targetType":"UnityEngine.Animator","targetTypeName":"UnityEngine.Animator","$version":"A"},"defaultValues":{"target":{"$content":2,"$type":"UnityEngine.Object"},"%name":{"$content":"IsRunning","$type":"System.String"},"%value":{"$content":true,"$type":"System.Boolean"}},"position":{"x":860.0,"y":213.0},"guid":"aee6b5e8-5dae-43c6-87f6-6184277d24ce","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"87"},{"member":{"name":"position","parameterTypes":null,"targetType":"UnityEngine.Transform","targetTypeName":"UnityEngine.Transform","$version":"A"},"defaultValues":{"target":null},"position":{"x":92.0,"y":503.0},"guid":"83ca0919-db04-4e6b-8c37-0e49e5eec2c5","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"91"},{"chainable":false,"parameterNames":["tag"],"member":{"name":"FindGameObjectWithTag","parameterTypes":["System.String"],"targetType":"UnityEngine.GameObject","targetTypeName":"UnityEngine.GameObject","$version":"A"},"defaultValues":{"%tag":{"$content":"Player","$type":"System.String"}},"position":{"x":65.0,"y":337.0},"guid":"ff55a182-23d9-492b-b5fc-5a1f5ca10fe3","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"94"},{"type":"System.Single","value":{"$content":4.0,"$type":"System.Single"},"defaultValues":{},"position":{"x":443.0,"y":711.0},"guid":"a007a81b-f06d-41f5-90c2-82f5085ea563","$version":"A","$type":"Unity.VisualScripting.Literal","$id":"98"},{"chainable":false,"parameterNames":["current","target","maxDelta"],"member":{"name":"MoveTowards","parameterTypes":["System.Single","System.Single","System.Single"],"targetType":"UnityEngine.Mathf","targetTypeName":"UnityEngine.Mathf","$version":"A"},"defaultValues":{"%current":{"$content":0.0,"$type":"System.Single"},"%target":{"$content":0.0,"$type":"System.Single"},"%maxDelta":{"$content":0.0,"$type":"System.Single"}},"position":{"x":785.0,"y":674.0},"guid":"da64a0fb-4ed2-448b-be91-ae6e82bd65b2","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"100"},{"sourceUnit":{"$ref":"87"},"sourceKey":"exit","destinationUnit":{"$ref":"68"},"destinationKey":"assign","guid":"37d49938-f33e-4430-bd29-35ec361b206d","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"20"},"sourceKey":"ifTrue","destinationUnit":{"$ref":"39"},"destinationKey":"enter","guid":"aeb4c034-9047-49f1-86b7-bf0f814ca2e2","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"48"},"sourceKey":"trigger","destinationUnit":{"$ref":"94"},"destinationKey":"enter","guid":"ecab2180-6223-4f9c-8ce7-c9e0bd7f62cb","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"55"},"sourceKey":"ifFalse","destinationUnit":{"$ref":"64"},"destinationKey":"enter","guid":"081c9bd8-a0c7-4722-8b9c-8a75515a982c","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"94"},"sourceKey":"exit","destinationUnit":{"$ref":"41"},"destinationKey":"assign","guid":"c709ab9f-f082-46e6-b2d1-bc725a956515","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"41"},"sourceKey":"assigned","destinationUnit":{"$ref":"55"},"destinationKey":"enter","guid":"ba579f39-4ad9-43cd-ad5e-f8e467ac589d","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"55"},"sourceKey":"ifTrue","destinationUnit":{"$ref":"87"},"destinationKey":"enter","guid":"a7927a9c-82f3-4b2b-b534-4f1d0a5ba2e0","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"68"},"sourceKey":"assigned","destinationUnit":{"$ref":"50"},"destinationKey":"assign","guid":"38f78bee-590f-4d60-9c43-6d51285a97ac","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"10"},"sourceKey":"trigger","destinationUnit":{"$ref":"20"},"destinationKey":"enter","guid":"c3faf21c-6c85-4ec0-b62f-0abce7d109db","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"53"},"sourceKey":"comparison","destinationUnit":{"$ref":"41"},"destinationKey":"input","guid":"c5df0b36-e609-45f2-a605-928f5ccecb74","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"91"},"sourceKey":"value","destinationUnit":{"$ref":"12"},"destinationKey":"%b","guid":"e2db6c06-207c-43c2-a314-2d7aed347870","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"74"},"sourceKey":"value","destinationUnit":{"$ref":"28"},"destinationKey":"a","guid":"e441f8b0-9971-4a57-8360-944fa00b378a","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"37"},"sourceKey":"value","destinationUnit":{"$ref":"18"},"destinationKey":"ifTrue","guid":"92a7f0d4-6682-471a-aa31-01f3c32a2244","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"26"},"sourceKey":"value","destinationUnit":{"$ref":"22"},"destinationKey":"%min","guid":"7a37763f-a614-4fa2-a987-a8cff15b0d58","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"43"},"sourceKey":"value","destinationUnit":{"$ref":"74"},"destinationKey":"target","guid":"581f8a13-27d3-4463-9a08-6b66156328c4","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"10"},"sourceKey":"collider","destinationUnit":{"$ref":"34"},"destinationKey":"target","guid":"e6006b86-ed47-43c5-bb5b-596e300d3b1b","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"30"},"sourceKey":"result","destinationUnit":{"$ref":"20"},"destinationKey":"condition","guid":"f3576d56-f472-4923-8944-968aabee9287","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"28"},"sourceKey":"comparison","destinationUnit":{"$ref":"50"},"destinationKey":"input","guid":"ad325e8b-8725-44a7-b2ac-95d736af98ef","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"100"},"sourceKey":"result","destinationUnit":{"$ref":"22"},"destinationKey":"%value","guid":"5384ceb3-09e2-48d6-b7fa-5913bddee2c1","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"71"},"sourceKey":"value","destinationUnit":{"$ref":"62"},"destinationKey":"b","guid":"c89fd3b5-d548-4cd0-897a-46416d84d0ce","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"91"},"sourceKey":"value","destinationUnit":{"$ref":"80"},"destinationKey":"target","guid":"9c8c6434-b8d0-43b0-ad90-0f6858c83cfb","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"34"},"sourceKey":"value","destinationUnit":{"$ref":"30"},"destinationKey":"target","guid":"d6309e08-9674-457f-832a-e36d3b166d53","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"94"},"sourceKey":"result","destinationUnit":{"$ref":"43"},"destinationKey":"target","guid":"5ef56152-d309-485b-bd33-b40e8cbfd0c7","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"62"},"sourceKey":"product","destinationUnit":{"$ref":"100"},"destinationKey":"%maxDelta","guid":"2b216fa7-b051-4136-b848-83ee7ad32416","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"98"},"sourceKey":"output","destinationUnit":{"$ref":"62"},"destinationKey":"a","guid":"19ffc199-23d3-4320-afc7-6dc7ad8f76a5","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"34"},"sourceKey":"value","destinationUnit":{"$ref":"39"},"destinationKey":"target","guid":"bb501640-7888-424a-ab3d-bca536d9e70b","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"16"},"sourceKey":"value","destinationUnit":{"$ref":"18"},"destinationKey":"condition","guid":"16c61886-4749-4bca-b27f-46c04ea9a838","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"12"},"sourceKey":"result","destinationUnit":{"$ref":"53"},"destinationKey":"a","guid":"eb34b2b6-e48d-4778-98e8-2590cfb1fcad","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"83"},"sourceKey":"result","destinationUnit":{"$ref":"68"},"destinationKey":"input","guid":"1cb5ca93-36fd-4f34-9a37-ca1b348270c2","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"43"},"sourceKey":"value","destinationUnit":{"$ref":"12"},"destinationKey":"%a","guid":"fb0a6675-3e58-46e8-b69d-586aba684ca3","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"41"},"sourceKey":"output","destinationUnit":{"$ref":"55"},"destinationKey":"condition","guid":"9ba32b95-bae8-4ca4-9df2-1e0e0d450900","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"57"},"sourceKey":"value","destinationUnit":{"$ref":"28"},"destinationKey":"b","guid":"15f7228f-af5a-44e0-8f87-389a9f308f35","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"80"},"sourceKey":"value","destinationUnit":{"$ref":"83"},"destinationKey":"%z","guid":"70d8f2be-aa3b-4fed-afb4-e78b49101e85","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"46"},"sourceKey":"value","destinationUnit":{"$ref":"22"},"destinationKey":"%max","guid":"4def9804-b833-45e5-afb8-013c64713685","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"57"},"sourceKey":"value","destinationUnit":{"$ref":"100"},"destinationKey":"%current","guid":"e9c079ff-0fba-452d-aab6-0bac21afe942","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"77"},"sourceKey":"value","destinationUnit":{"$ref":"83"},"destinationKey":"%y","guid":"2c089618-5961-403c-a3fc-6a981a69b3e9","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"91"},"sourceKey":"value","destinationUnit":{"$ref":"57"},"destinationKey":"target","guid":"0128ff98-f513-497f-ba8a-bca5f13fdaa3","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"91"},"sourceKey":"value","destinationUnit":{"$ref":"77"},"destinationKey":"target","guid":"ce42a641-b075-4604-8851-7178a213faf1","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"74"},"sourceKey":"value","destinationUnit":{"$ref":"100"},"destinationKey":"%target","guid":"d926401c-8077-4229-b194-a91a5d0c4f1b","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"22"},"sourceKey":"result","destinationUnit":{"$ref":"83"},"destinationKey":"%x","guid":"5b74b3d1-b22a-4dbc-83f7-542d49f1e296","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"18"},"sourceKey":"selection","destinationUnit":{"$ref":"53"},"destinationKey":"b","guid":"6cf9afc0-c45b-4412-b538-eb85b6104138","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"60"},"sourceKey":"output","destinationUnit":{"$ref":"18"},"destinationKey":"ifFalse","guid":"85aa4556-77ec-4ab9-b6e0-208ecc9b4529","$type":"Unity.VisualScripting.ValueConnection"},{"position":{"xMin":-119.0,"yMin":-548.0,"xMax":897.0,"yMax":-96.0},"label":"Quita vidas ","comment":null,"color":{"r":0.0,"g":0.0,"b":0.0,"a":1.0},"guid":"21f011f4-7ea5-4c74-8a56-c1aa4caaae4d","$version":"A","$type":"Unity.VisualScripting.GraphGroup"},{"position":{"xMin":-239.3333,"yMin":48.99998,"xMax":1523.334,"yMax":1412.667},"label":"Polvoron persigue y ataca ","comment":null,"color":{"r":1.0,"g":0.0,"b":0.0,"a":1.0},"guid":"1c97c840-3e38-45ca-b82e-3c3e416240d6","$version":"A","$type":"Unity.VisualScripting.GraphGroup"}],"$version":"A"}}}'
     _objectReferences:
     - {fileID: 2087906893}
     - {fileID: 2087906892}
@@ -6471,7 +6648,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 5.7
+      value: 5.4
       objectReference: {fileID: 0}
     - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
       propertyPath: m_LocalPosition.z
@@ -6673,6 +6850,185 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!1 &1400004065
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1400004071}
+  - component: {fileID: 1400004070}
+  - component: {fileID: 1400004069}
+  - component: {fileID: 1400004068}
+  - component: {fileID: 1400004067}
+  - component: {fileID: 1400004066}
+  m_Layer: 0
+  m_Name: Polvoron perseguidor (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!61 &1400004066
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1400004065}
+  m_Enabled: 0
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.05325365, y: -0.89399874}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 3.4496412, y: 2.7879975}
+  m_EdgeRadius: 0
+--- !u!50 &1400004067
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1400004065}
+  m_BodyType: 1
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 7
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 1
+  m_SleepingMode: 1
+  m_CollisionDetection: 1
+  m_Constraints: 4
+--- !u!114 &1400004068
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1400004065}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2fe5546f775c47d2820aa5e8a715f53, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.VisualScripting.Flow::Unity.VisualScripting.ScriptMachine
+  _data:
+    _json: '{"nest":{"source":"Embed","macro":null,"embed":{"variables":{"Kind":"Flow","collection":{"$content":[],"$version":"A"},"$version":"A"},"controlInputDefinitions":[],"controlOutputDefinitions":[],"valueInputDefinitions":[],"valueOutputDefinitions":[],"title":null,"summary":null,"pan":{"x":273.9682,"y":833.1251},"zoom":0.3,"elements":[{"coroutine":false,"defaultValues":{"target":null},"position":{"x":-97.0,"y":-474.0},"guid":"826e7513-8c64-45d1-9687-76453c0c4411","$version":"A","$type":"Unity.VisualScripting.OnTriggerEnter2D","$id":"10"},{"type":"System.Single","value":{"$content":6.0,"$type":"System.Single"},"defaultValues":{},"position":{"x":547.0,"y":529.0},"guid":"0863e310-71ae-448b-8dbb-8567e9d4c506","$version":"A","$type":"Unity.VisualScripting.Literal","$id":"12"},{"defaultValues":{},"position":{"x":624.0,"y":772.0},"guid":"20b77813-055b-4191-868b-6461d9b85cb9","$version":"A","$type":"Unity.VisualScripting.GenericMultiply","$id":"14"},{"chainable":false,"parameterNames":["name","value"],"member":{"name":"SetBool","parameterTypes":["System.String","System.Boolean"],"targetType":"UnityEngine.Animator","targetTypeName":"UnityEngine.Animator","$version":"A"},"defaultValues":{"target":{"$content":0,"$type":"UnityEngine.Object"},"%name":{"$content":"IsRunning","$type":"System.String"},"%value":{"$content":false,"$type":"System.Boolean"}},"position":{"x":869.0,"y":390.0},"guid":"f0bee525-b514-43f7-8726-01ae5d62f731","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"16"},{"chainable":false,"member":{"name":"position","parameterTypes":null,"targetType":"UnityEngine.Transform","targetTypeName":"UnityEngine.Transform","$version":"A"},"defaultValues":{"target":null,"input":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"}},"position":{"x":1104.0,"y":735.0},"guid":"54f2fa3e-5f39-417f-8f4f-86d975c6030d","$version":"A","$type":"Unity.VisualScripting.SetMember","$id":"20"},{"member":{"name":"deltaTime","parameterTypes":null,"targetType":"UnityEngine.Time","targetTypeName":"UnityEngine.Time","$version":"A"},"defaultValues":{},"position":{"x":421.0,"y":831.0},"guid":"87528beb-2828-4acd-8ede-847ec9039472","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"23"},{"member":{"name":"x","parameterTypes":null,"targetType":"UnityEngine.Vector3","targetTypeName":"UnityEngine.Vector3","$version":"A"},"defaultValues":{"target":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"}},"position":{"x":682.0,"y":349.0},"guid":"68fa89f9-ef17-475f-b998-810e30174ab9","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"26"},{"member":{"name":"y","parameterTypes":null,"targetType":"UnityEngine.Vector3","targetTypeName":"UnityEngine.Vector3","$version":"A"},"defaultValues":{"target":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"}},"position":{"x":265.0,"y":744.0},"guid":"394d06b1-13f0-442c-acc6-f043621b14e3","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"29"},{"member":{"name":"z","parameterTypes":null,"targetType":"UnityEngine.Vector3","targetTypeName":"UnityEngine.Vector3","$version":"A"},"defaultValues":{"target":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"}},"position":{"x":257.0,"y":847.0},"guid":"4de6c986-e2cc-4bc0-82e2-c25d8c850520","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"32"},{"chainable":false,"parameterNames":["x","y","z"],"member":{"name":".ctor","parameterTypes":["System.Single","System.Single","System.Single"],"targetType":"UnityEngine.Vector3","targetTypeName":"UnityEngine.Vector3","$version":"A"},"defaultValues":{"%x":{"$content":0.0,"$type":"System.Single"},"%y":{"$content":0.0,"$type":"System.Single"},"%z":{"$content":0.0,"$type":"System.Single"}},"position":{"x":954.0,"y":867.0},"guid":"4dfead2f-4c8f-47e6-82eb-3a5dc079fdd2","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"35"},{"chainable":false,"parameterNames":["name","value"],"member":{"name":"SetBool","parameterTypes":["System.String","System.Boolean"],"targetType":"UnityEngine.Animator","targetTypeName":"UnityEngine.Animator","$version":"A"},"defaultValues":{"target":{"$content":1,"$type":"UnityEngine.Object"},"%name":{"$content":"IsRunning","$type":"System.String"},"%value":{"$content":true,"$type":"System.Boolean"}},"position":{"x":860.0,"y":213.0},"guid":"aee6b5e8-5dae-43c6-87f6-6184277d24ce","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"39"},{"member":{"name":"position","parameterTypes":null,"targetType":"UnityEngine.Transform","targetTypeName":"UnityEngine.Transform","$version":"A"},"defaultValues":{"target":null},"position":{"x":92.0,"y":503.0},"guid":"83ca0919-db04-4e6b-8c37-0e49e5eec2c5","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"43"},{"chainable":false,"parameterNames":["tag"],"member":{"name":"FindGameObjectWithTag","parameterTypes":["System.String"],"targetType":"UnityEngine.GameObject","targetTypeName":"UnityEngine.GameObject","$version":"A"},"defaultValues":{"%tag":{"$content":"Player","$type":"System.String"}},"position":{"x":65.0,"y":337.0},"guid":"ff55a182-23d9-492b-b5fc-5a1f5ca10fe3","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"46"},{"type":"System.Single","value":{"$content":4.0,"$type":"System.Single"},"defaultValues":{},"position":{"x":443.0,"y":711.0},"guid":"a007a81b-f06d-41f5-90c2-82f5085ea563","$version":"A","$type":"Unity.VisualScripting.Literal","$id":"50"},{"chainable":false,"parameterNames":["current","target","maxDelta"],"member":{"name":"MoveTowards","parameterTypes":["System.Single","System.Single","System.Single"],"targetType":"UnityEngine.Mathf","targetTypeName":"UnityEngine.Mathf","$version":"A"},"defaultValues":{"%current":{"$content":0.0,"$type":"System.Single"},"%target":{"$content":0.0,"$type":"System.Single"},"%maxDelta":{"$content":0.0,"$type":"System.Single"}},"position":{"x":785.0,"y":674.0},"guid":"da64a0fb-4ed2-448b-be91-ae6e82bd65b2","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"52"},{"member":{"name":"x","parameterTypes":null,"targetType":"UnityEngine.Vector3","targetTypeName":"UnityEngine.Vector3","$version":"A"},"defaultValues":{"target":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"}},"position":{"x":252.0,"y":625.0},"guid":"77cd3c5e-7a06-4ec2-9d07-547d22f17f72","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"56"},{"defaultValues":{},"position":{"x":527.0,"y":279.0},"guid":"2b86d344-64b6-4757-8bf7-9e4e7dd5ad78","$version":"A","$type":"Unity.VisualScripting.If","$id":"59"},{"chainable":false,"member":{"name":"flipX","parameterTypes":null,"targetType":"UnityEngine.SpriteRenderer","targetTypeName":"UnityEngine.SpriteRenderer","$version":"A"},"defaultValues":{"target":{"$content":2,"$type":"UnityEngine.Object"},"input":{"$content":false,"$type":"System.Boolean"}},"position":{"x":1246.0,"y":468.0},"guid":"6bc422b1-e191-4221-931a-55139eda977f","$version":"A","$type":"Unity.VisualScripting.SetMember","$id":"61"},{"numeric":true,"defaultValues":{"b":{"$content":0.0,"$type":"System.Single"}},"position":{"x":710.0,"y":456.0},"guid":"f4c89be9-06a8-495f-a87e-3f56d7de840a","$version":"A","$type":"Unity.VisualScripting.Less","$id":"64"},{"chainable":false,"parameterNames":["a","b"],"member":{"name":"Distance","parameterTypes":["UnityEngine.Vector2","UnityEngine.Vector2"],"targetType":"UnityEngine.Vector2","targetTypeName":"UnityEngine.Vector2","$version":"A"},"defaultValues":{"%a":{"x":0.0,"y":0.0,"$type":"UnityEngine.Vector2"},"%b":{"x":0.0,"y":0.0,"$type":"UnityEngine.Vector2"}},"position":{"x":386.0,"y":469.0},"guid":"62eb4f3d-d33c-436f-9189-f5e07974908c","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"66"},{"specifyFallback":false,"kind":"Object","defaultValues":{"name":{"$content":"isChasing","$type":"System.String"},"object":null},"position":{"x":239.0,"y":961.0},"guid":"24938ba6-9cfd-4a9c-b9a3-ff8c8e645f59","$version":"A","$type":"Unity.VisualScripting.GetVariable","$id":"70"},{"defaultValues":{},"position":{"x":452.0,"y":1031.0},"guid":"47afb97e-016f-49b5-be82-a3cd3ef032d1","$version":"A","$type":"Unity.VisualScripting.SelectUnit","$id":"72"},{"chainable":false,"parameterNames":["value","min","max"],"member":{"name":"Clamp","parameterTypes":["System.Single","System.Single","System.Single"],"targetType":"UnityEngine.Mathf","targetTypeName":"UnityEngine.Mathf","$version":"A"},"defaultValues":{"%value":{"$content":0.0,"$type":"System.Single"},"%min":{"$content":0.0,"$type":"System.Single"},"%max":{"$content":0.0,"$type":"System.Single"}},"position":{"x":829.0,"y":1028.0},"guid":"e22dfe88-b1af-471d-b716-60761e0339c0","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"74"},{"specifyFallback":false,"kind":"Object","defaultValues":{"name":{"$content":"minX","$type":"System.String"},"object":null},"position":{"x":619.0,"y":980.0},"guid":"efe22850-e163-45a2-aa9c-b615d3847509","$version":"A","$type":"Unity.VisualScripting.GetVariable","$id":"78"},{"numeric":true,"defaultValues":{"b":{"$content":0.0,"$type":"System.Single"}},"position":{"x":1010.0,"y":566.0},"guid":"39daa7a4-4d9c-44d7-a724-a4e4f6ec161f","$version":"A","$type":"Unity.VisualScripting.Less","$id":"80"},{"defaultValues":{},"position":{"x":546.0,"y":-472.0},"guid":"e36e4f46-6ee9-472d-bac2-3cea029cc9a3","$version":"A","$type":"Unity.VisualScripting.If","$id":"82"},{"member":{"name":"gameObject","parameterTypes":null,"targetType":"UnityEngine.GameObject","targetTypeName":"UnityEngine.GameObject","$version":"A"},"defaultValues":{"target":null},"position":{"x":119.0,"y":-349.0},"guid":"573aa586-33ac-4eab-958a-cf3e57ed3fbc","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"84"},{"specifyFallback":false,"kind":"Object","defaultValues":{"name":{"$content":"loseRange","$type":"System.String"},"object":null},"position":{"x":246.0,"y":1104.0},"guid":"290d103f-f692-4477-b7c7-2df28350241f","$version":"A","$type":"Unity.VisualScripting.GetVariable","$id":"87"},{"argumentCount":0,"defaultValues":{"name":{"$content":"LostLife","$type":"System.String"},"target":null},"position":{"x":700.0,"y":-490.0},"guid":"2df71afd-6050-4721-b27f-36aa6f668f36","$version":"A","$type":"Unity.VisualScripting.TriggerCustomEvent","$id":"89"},{"kind":"Object","defaultValues":{"name":{"$content":"isChasing","$type":"System.String"},"object":null},"position":{"x":336.0,"y":109.0},"guid":"d1fdcde8-635b-4ad9-9ccc-d9389d81a313","$version":"A","$type":"Unity.VisualScripting.SetVariable","$id":"91"},{"member":{"name":"position","parameterTypes":null,"targetType":"UnityEngine.Transform","targetTypeName":"UnityEngine.Transform","$version":"A"},"defaultValues":{"target":null},"position":{"x":335.0,"y":342.0},"guid":"eb7ea0c0-876d-45fc-ab1c-06e322e15994","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"93"},{"specifyFallback":false,"kind":"Object","defaultValues":{"name":{"$content":"maxX","$type":"System.String"},"object":null},"position":{"x":622.0,"y":1115.0},"guid":"8d073786-e74a-465c-bdd3-ee3a460f3509","$version":"A","$type":"Unity.VisualScripting.GetVariable","$id":"96"},{"coroutine":false,"defaultValues":{},"position":{"x":-141.0,"y":342.0},"guid":"a32c68f1-c6ad-4895-84e1-89e057830dfe","$version":"A","$type":"Unity.VisualScripting.Update","$id":"98"},{"chainable":false,"parameterNames":["tag"],"member":{"name":"CompareTag","parameterTypes":["System.String"],"targetType":"UnityEngine.GameObject","targetTypeName":"UnityEngine.GameObject","$version":"A"},"defaultValues":{"target":null,"%tag":{"$content":"Player","$type":"System.String"}},"position":{"x":397.0,"y":-289.0},"guid":"6daf95a8-66f4-4598-9d32-45f727624b88","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"100"},{"sourceUnit":{"$ref":"39"},"sourceKey":"exit","destinationUnit":{"$ref":"20"},"destinationKey":"assign","guid":"37d49938-f33e-4430-bd29-35ec361b206d","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"82"},"sourceKey":"ifTrue","destinationUnit":{"$ref":"89"},"destinationKey":"enter","guid":"aeb4c034-9047-49f1-86b7-bf0f814ca2e2","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"98"},"sourceKey":"trigger","destinationUnit":{"$ref":"46"},"destinationKey":"enter","guid":"ecab2180-6223-4f9c-8ce7-c9e0bd7f62cb","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"59"},"sourceKey":"ifFalse","destinationUnit":{"$ref":"16"},"destinationKey":"enter","guid":"081c9bd8-a0c7-4722-8b9c-8a75515a982c","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"91"},"sourceKey":"assigned","destinationUnit":{"$ref":"59"},"destinationKey":"enter","guid":"ba579f39-4ad9-43cd-ad5e-f8e467ac589d","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"59"},"sourceKey":"ifTrue","destinationUnit":{"$ref":"39"},"destinationKey":"enter","guid":"a7927a9c-82f3-4b2b-b534-4f1d0a5ba2e0","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"20"},"sourceKey":"assigned","destinationUnit":{"$ref":"61"},"destinationKey":"assign","guid":"38f78bee-590f-4d60-9c43-6d51285a97ac","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"10"},"sourceKey":"trigger","destinationUnit":{"$ref":"82"},"destinationKey":"enter","guid":"c3faf21c-6c85-4ec0-b62f-0abce7d109db","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"46"},"sourceKey":"exit","destinationUnit":{"$ref":"91"},"destinationKey":"assign","guid":"c709ab9f-f082-46e6-b2d1-bc725a956515","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"91"},"sourceKey":"output","destinationUnit":{"$ref":"59"},"destinationKey":"condition","guid":"9ba32b95-bae8-4ca4-9df2-1e0e0d450900","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"50"},"sourceKey":"output","destinationUnit":{"$ref":"14"},"destinationKey":"a","guid":"19ffc199-23d3-4320-afc7-6dc7ad8f76a5","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"84"},"sourceKey":"value","destinationUnit":{"$ref":"89"},"destinationKey":"target","guid":"bb501640-7888-424a-ab3d-bca536d9e70b","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"70"},"sourceKey":"value","destinationUnit":{"$ref":"72"},"destinationKey":"condition","guid":"16c61886-4749-4bca-b27f-46c04ea9a838","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"66"},"sourceKey":"result","destinationUnit":{"$ref":"64"},"destinationKey":"a","guid":"eb34b2b6-e48d-4778-98e8-2590cfb1fcad","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"35"},"sourceKey":"result","destinationUnit":{"$ref":"20"},"destinationKey":"input","guid":"1cb5ca93-36fd-4f34-9a37-ca1b348270c2","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"93"},"sourceKey":"value","destinationUnit":{"$ref":"66"},"destinationKey":"%a","guid":"fb0a6675-3e58-46e8-b69d-586aba684ca3","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"56"},"sourceKey":"value","destinationUnit":{"$ref":"80"},"destinationKey":"b","guid":"15f7228f-af5a-44e0-8f87-389a9f308f35","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"26"},"sourceKey":"value","destinationUnit":{"$ref":"52"},"destinationKey":"%target","guid":"d926401c-8077-4229-b194-a91a5d0c4f1b","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"96"},"sourceKey":"value","destinationUnit":{"$ref":"74"},"destinationKey":"%max","guid":"4def9804-b833-45e5-afb8-013c64713685","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"56"},"sourceKey":"value","destinationUnit":{"$ref":"52"},"destinationKey":"%current","guid":"e9c079ff-0fba-452d-aab6-0bac21afe942","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"29"},"sourceKey":"value","destinationUnit":{"$ref":"35"},"destinationKey":"%y","guid":"2c089618-5961-403c-a3fc-6a981a69b3e9","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"43"},"sourceKey":"value","destinationUnit":{"$ref":"56"},"destinationKey":"target","guid":"0128ff98-f513-497f-ba8a-bca5f13fdaa3","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"43"},"sourceKey":"value","destinationUnit":{"$ref":"29"},"destinationKey":"target","guid":"ce42a641-b075-4604-8851-7178a213faf1","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"14"},"sourceKey":"product","destinationUnit":{"$ref":"52"},"destinationKey":"%maxDelta","guid":"2b216fa7-b051-4136-b848-83ee7ad32416","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"74"},"sourceKey":"result","destinationUnit":{"$ref":"35"},"destinationKey":"%x","guid":"5b74b3d1-b22a-4dbc-83f7-542d49f1e296","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"72"},"sourceKey":"selection","destinationUnit":{"$ref":"64"},"destinationKey":"b","guid":"6cf9afc0-c45b-4412-b538-eb85b6104138","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"12"},"sourceKey":"output","destinationUnit":{"$ref":"72"},"destinationKey":"ifFalse","guid":"85aa4556-77ec-4ab9-b6e0-208ecc9b4529","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"32"},"sourceKey":"value","destinationUnit":{"$ref":"35"},"destinationKey":"%z","guid":"70d8f2be-aa3b-4fed-afb4-e78b49101e85","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"46"},"sourceKey":"result","destinationUnit":{"$ref":"93"},"destinationKey":"target","guid":"5ef56152-d309-485b-bd33-b40e8cbfd0c7","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"93"},"sourceKey":"value","destinationUnit":{"$ref":"26"},"destinationKey":"target","guid":"581f8a13-27d3-4463-9a08-6b66156328c4","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"43"},"sourceKey":"value","destinationUnit":{"$ref":"32"},"destinationKey":"target","guid":"9c8c6434-b8d0-43b0-ad90-0f6858c83cfb","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"84"},"sourceKey":"value","destinationUnit":{"$ref":"100"},"destinationKey":"target","guid":"d6309e08-9674-457f-832a-e36d3b166d53","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"64"},"sourceKey":"comparison","destinationUnit":{"$ref":"91"},"destinationKey":"input","guid":"c5df0b36-e609-45f2-a605-928f5ccecb74","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"26"},"sourceKey":"value","destinationUnit":{"$ref":"80"},"destinationKey":"a","guid":"e441f8b0-9971-4a57-8360-944fa00b378a","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"87"},"sourceKey":"value","destinationUnit":{"$ref":"72"},"destinationKey":"ifTrue","guid":"92a7f0d4-6682-471a-aa31-01f3c32a2244","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"78"},"sourceKey":"value","destinationUnit":{"$ref":"74"},"destinationKey":"%min","guid":"7a37763f-a614-4fa2-a987-a8cff15b0d58","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"10"},"sourceKey":"collider","destinationUnit":{"$ref":"84"},"destinationKey":"target","guid":"e6006b86-ed47-43c5-bb5b-596e300d3b1b","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"100"},"sourceKey":"result","destinationUnit":{"$ref":"82"},"destinationKey":"condition","guid":"f3576d56-f472-4923-8944-968aabee9287","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"80"},"sourceKey":"comparison","destinationUnit":{"$ref":"61"},"destinationKey":"input","guid":"ad325e8b-8725-44a7-b2ac-95d736af98ef","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"52"},"sourceKey":"result","destinationUnit":{"$ref":"74"},"destinationKey":"%value","guid":"5384ceb3-09e2-48d6-b7fa-5913bddee2c1","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"23"},"sourceKey":"value","destinationUnit":{"$ref":"14"},"destinationKey":"b","guid":"c89fd3b5-d548-4cd0-897a-46416d84d0ce","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"43"},"sourceKey":"value","destinationUnit":{"$ref":"66"},"destinationKey":"%b","guid":"e2db6c06-207c-43c2-a314-2d7aed347870","$type":"Unity.VisualScripting.ValueConnection"},{"position":{"xMin":-119.0,"yMin":-548.0,"xMax":897.0,"yMax":-96.0},"label":"Quita vidas ","comment":null,"color":{"r":0.0,"g":0.0,"b":0.0,"a":1.0},"guid":"21f011f4-7ea5-4c74-8a56-c1aa4caaae4d","$version":"A","$type":"Unity.VisualScripting.GraphGroup"},{"position":{"xMin":-239.3333,"yMin":48.99998,"xMax":1523.334,"yMax":1412.667},"label":"Polvoron persigue y ataca ","comment":null,"color":{"r":1.0,"g":0.0,"b":0.0,"a":1.0},"guid":"1c97c840-3e38-45ca-b82e-3c3e416240d6","$version":"A","$type":"Unity.VisualScripting.GraphGroup"}],"$version":"A"}}}'
+    _objectReferences:
+    - {fileID: 1637641818}
+    - {fileID: 1637641818}
+    - {fileID: 1637641816}
+--- !u!114 &1400004069
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1400004065}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e741851cba3ad425c91ecf922cc6b379, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.VisualScripting.Core::Unity.VisualScripting.Variables
+  _data:
+    _json: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"speed","value":{"$content":7.0,"$type":"System.Single"},"typeHandle":{"Identification":"System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"detectionRange","value":{"$content":8.0,"$type":"System.Single"},"typeHandle":{"Identification":"System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"attackRange","value":{"$content":1.5,"$type":"System.Single"},"typeHandle":{"Identification":"System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"minX","value":{"$content":84.2,"$type":"System.Single"},"typeHandle":{"Identification":"System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"maxX","value":{"$content":121.0,"$type":"System.Single"},"typeHandle":{"Identification":"System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"isChasing","value":{"$content":false,"$type":"System.Boolean"},"typeHandle":{"Identification":"System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"loseRange","value":{"$content":10.0,"$type":"System.Single"},"typeHandle":{"Identification":"System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
+    _objectReferences: []
+--- !u!58 &1400004070
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1400004065}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.15756321, y: -1.0658662}
+  m_Radius: 1.1
+--- !u!4 &1400004071
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1400004065}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 84.27, y: -5.28, z: 0}
+  m_LocalScale: {x: 0.7, y: 0.7, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1637641817}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1441548910
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6836,7 +7192,7 @@ Transform:
   m_GameObject: {fileID: 1458533963}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 8.979736, y: 2.0000005, z: -10}
+  m_LocalPosition: {x: 3.0899403, y: 2.0000005, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6965,6 +7321,247 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
   m_PrefabInstance: {fileID: 1498988699}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1538319478
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1538319484}
+  - component: {fileID: 1538319483}
+  - component: {fileID: 1538319482}
+  - component: {fileID: 1538319481}
+  - component: {fileID: 1538319480}
+  - component: {fileID: 1538319479}
+  m_Layer: 0
+  m_Name: Polvoron perseguidor (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!61 &1538319479
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1538319478}
+  m_Enabled: 0
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.05325365, y: -0.89399874}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 3.4496412, y: 2.7879975}
+  m_EdgeRadius: 0
+--- !u!50 &1538319480
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1538319478}
+  m_BodyType: 1
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 7
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 1
+  m_SleepingMode: 1
+  m_CollisionDetection: 1
+  m_Constraints: 4
+--- !u!114 &1538319481
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1538319478}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2fe5546f775c47d2820aa5e8a715f53, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.VisualScripting.Flow::Unity.VisualScripting.ScriptMachine
+  _data:
+    _json: '{"nest":{"source":"Embed","macro":null,"embed":{"variables":{"Kind":"Flow","collection":{"$content":[],"$version":"A"},"$version":"A"},"controlInputDefinitions":[],"controlOutputDefinitions":[],"valueInputDefinitions":[],"valueOutputDefinitions":[],"title":null,"summary":null,"pan":{"x":273.9682,"y":833.1251},"zoom":0.3,"elements":[{"coroutine":false,"defaultValues":{"target":null},"position":{"x":-97.0,"y":-474.0},"guid":"826e7513-8c64-45d1-9687-76453c0c4411","$version":"A","$type":"Unity.VisualScripting.OnTriggerEnter2D","$id":"10"},{"type":"System.Single","value":{"$content":6.0,"$type":"System.Single"},"defaultValues":{},"position":{"x":547.0,"y":529.0},"guid":"0863e310-71ae-448b-8dbb-8567e9d4c506","$version":"A","$type":"Unity.VisualScripting.Literal","$id":"12"},{"defaultValues":{},"position":{"x":624.0,"y":772.0},"guid":"20b77813-055b-4191-868b-6461d9b85cb9","$version":"A","$type":"Unity.VisualScripting.GenericMultiply","$id":"14"},{"chainable":false,"parameterNames":["name","value"],"member":{"name":"SetBool","parameterTypes":["System.String","System.Boolean"],"targetType":"UnityEngine.Animator","targetTypeName":"UnityEngine.Animator","$version":"A"},"defaultValues":{"target":{"$content":0,"$type":"UnityEngine.Object"},"%name":{"$content":"IsRunning","$type":"System.String"},"%value":{"$content":false,"$type":"System.Boolean"}},"position":{"x":869.0,"y":390.0},"guid":"f0bee525-b514-43f7-8726-01ae5d62f731","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"16"},{"chainable":false,"member":{"name":"position","parameterTypes":null,"targetType":"UnityEngine.Transform","targetTypeName":"UnityEngine.Transform","$version":"A"},"defaultValues":{"target":null,"input":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"}},"position":{"x":1104.0,"y":735.0},"guid":"54f2fa3e-5f39-417f-8f4f-86d975c6030d","$version":"A","$type":"Unity.VisualScripting.SetMember","$id":"20"},{"member":{"name":"deltaTime","parameterTypes":null,"targetType":"UnityEngine.Time","targetTypeName":"UnityEngine.Time","$version":"A"},"defaultValues":{},"position":{"x":421.0,"y":831.0},"guid":"87528beb-2828-4acd-8ede-847ec9039472","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"23"},{"member":{"name":"x","parameterTypes":null,"targetType":"UnityEngine.Vector3","targetTypeName":"UnityEngine.Vector3","$version":"A"},"defaultValues":{"target":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"}},"position":{"x":682.0,"y":349.0},"guid":"68fa89f9-ef17-475f-b998-810e30174ab9","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"26"},{"member":{"name":"y","parameterTypes":null,"targetType":"UnityEngine.Vector3","targetTypeName":"UnityEngine.Vector3","$version":"A"},"defaultValues":{"target":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"}},"position":{"x":265.0,"y":744.0},"guid":"394d06b1-13f0-442c-acc6-f043621b14e3","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"29"},{"member":{"name":"z","parameterTypes":null,"targetType":"UnityEngine.Vector3","targetTypeName":"UnityEngine.Vector3","$version":"A"},"defaultValues":{"target":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"}},"position":{"x":257.0,"y":847.0},"guid":"4de6c986-e2cc-4bc0-82e2-c25d8c850520","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"32"},{"chainable":false,"parameterNames":["x","y","z"],"member":{"name":".ctor","parameterTypes":["System.Single","System.Single","System.Single"],"targetType":"UnityEngine.Vector3","targetTypeName":"UnityEngine.Vector3","$version":"A"},"defaultValues":{"%x":{"$content":0.0,"$type":"System.Single"},"%y":{"$content":0.0,"$type":"System.Single"},"%z":{"$content":0.0,"$type":"System.Single"}},"position":{"x":954.0,"y":867.0},"guid":"4dfead2f-4c8f-47e6-82eb-3a5dc079fdd2","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"35"},{"chainable":false,"parameterNames":["name","value"],"member":{"name":"SetBool","parameterTypes":["System.String","System.Boolean"],"targetType":"UnityEngine.Animator","targetTypeName":"UnityEngine.Animator","$version":"A"},"defaultValues":{"target":{"$content":1,"$type":"UnityEngine.Object"},"%name":{"$content":"IsRunning","$type":"System.String"},"%value":{"$content":true,"$type":"System.Boolean"}},"position":{"x":860.0,"y":213.0},"guid":"aee6b5e8-5dae-43c6-87f6-6184277d24ce","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"39"},{"member":{"name":"position","parameterTypes":null,"targetType":"UnityEngine.Transform","targetTypeName":"UnityEngine.Transform","$version":"A"},"defaultValues":{"target":null},"position":{"x":92.0,"y":503.0},"guid":"83ca0919-db04-4e6b-8c37-0e49e5eec2c5","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"43"},{"chainable":false,"parameterNames":["tag"],"member":{"name":"FindGameObjectWithTag","parameterTypes":["System.String"],"targetType":"UnityEngine.GameObject","targetTypeName":"UnityEngine.GameObject","$version":"A"},"defaultValues":{"%tag":{"$content":"Player","$type":"System.String"}},"position":{"x":65.0,"y":337.0},"guid":"ff55a182-23d9-492b-b5fc-5a1f5ca10fe3","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"46"},{"type":"System.Single","value":{"$content":4.0,"$type":"System.Single"},"defaultValues":{},"position":{"x":443.0,"y":711.0},"guid":"a007a81b-f06d-41f5-90c2-82f5085ea563","$version":"A","$type":"Unity.VisualScripting.Literal","$id":"50"},{"chainable":false,"parameterNames":["current","target","maxDelta"],"member":{"name":"MoveTowards","parameterTypes":["System.Single","System.Single","System.Single"],"targetType":"UnityEngine.Mathf","targetTypeName":"UnityEngine.Mathf","$version":"A"},"defaultValues":{"%current":{"$content":0.0,"$type":"System.Single"},"%target":{"$content":0.0,"$type":"System.Single"},"%maxDelta":{"$content":0.0,"$type":"System.Single"}},"position":{"x":785.0,"y":674.0},"guid":"da64a0fb-4ed2-448b-be91-ae6e82bd65b2","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"52"},{"member":{"name":"x","parameterTypes":null,"targetType":"UnityEngine.Vector3","targetTypeName":"UnityEngine.Vector3","$version":"A"},"defaultValues":{"target":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"}},"position":{"x":252.0,"y":625.0},"guid":"77cd3c5e-7a06-4ec2-9d07-547d22f17f72","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"56"},{"defaultValues":{},"position":{"x":527.0,"y":279.0},"guid":"2b86d344-64b6-4757-8bf7-9e4e7dd5ad78","$version":"A","$type":"Unity.VisualScripting.If","$id":"59"},{"chainable":false,"member":{"name":"flipX","parameterTypes":null,"targetType":"UnityEngine.SpriteRenderer","targetTypeName":"UnityEngine.SpriteRenderer","$version":"A"},"defaultValues":{"target":{"$content":2,"$type":"UnityEngine.Object"},"input":{"$content":false,"$type":"System.Boolean"}},"position":{"x":1246.0,"y":468.0},"guid":"6bc422b1-e191-4221-931a-55139eda977f","$version":"A","$type":"Unity.VisualScripting.SetMember","$id":"61"},{"numeric":true,"defaultValues":{"b":{"$content":0.0,"$type":"System.Single"}},"position":{"x":710.0,"y":456.0},"guid":"f4c89be9-06a8-495f-a87e-3f56d7de840a","$version":"A","$type":"Unity.VisualScripting.Less","$id":"64"},{"chainable":false,"parameterNames":["a","b"],"member":{"name":"Distance","parameterTypes":["UnityEngine.Vector2","UnityEngine.Vector2"],"targetType":"UnityEngine.Vector2","targetTypeName":"UnityEngine.Vector2","$version":"A"},"defaultValues":{"%a":{"x":0.0,"y":0.0,"$type":"UnityEngine.Vector2"},"%b":{"x":0.0,"y":0.0,"$type":"UnityEngine.Vector2"}},"position":{"x":386.0,"y":469.0},"guid":"62eb4f3d-d33c-436f-9189-f5e07974908c","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"66"},{"specifyFallback":false,"kind":"Object","defaultValues":{"name":{"$content":"isChasing","$type":"System.String"},"object":null},"position":{"x":239.0,"y":961.0},"guid":"24938ba6-9cfd-4a9c-b9a3-ff8c8e645f59","$version":"A","$type":"Unity.VisualScripting.GetVariable","$id":"70"},{"defaultValues":{},"position":{"x":452.0,"y":1031.0},"guid":"47afb97e-016f-49b5-be82-a3cd3ef032d1","$version":"A","$type":"Unity.VisualScripting.SelectUnit","$id":"72"},{"chainable":false,"parameterNames":["value","min","max"],"member":{"name":"Clamp","parameterTypes":["System.Single","System.Single","System.Single"],"targetType":"UnityEngine.Mathf","targetTypeName":"UnityEngine.Mathf","$version":"A"},"defaultValues":{"%value":{"$content":0.0,"$type":"System.Single"},"%min":{"$content":0.0,"$type":"System.Single"},"%max":{"$content":0.0,"$type":"System.Single"}},"position":{"x":829.0,"y":1028.0},"guid":"e22dfe88-b1af-471d-b716-60761e0339c0","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"74"},{"specifyFallback":false,"kind":"Object","defaultValues":{"name":{"$content":"minX","$type":"System.String"},"object":null},"position":{"x":619.0,"y":980.0},"guid":"efe22850-e163-45a2-aa9c-b615d3847509","$version":"A","$type":"Unity.VisualScripting.GetVariable","$id":"78"},{"numeric":true,"defaultValues":{"b":{"$content":0.0,"$type":"System.Single"}},"position":{"x":1010.0,"y":566.0},"guid":"39daa7a4-4d9c-44d7-a724-a4e4f6ec161f","$version":"A","$type":"Unity.VisualScripting.Less","$id":"80"},{"defaultValues":{},"position":{"x":546.0,"y":-472.0},"guid":"e36e4f46-6ee9-472d-bac2-3cea029cc9a3","$version":"A","$type":"Unity.VisualScripting.If","$id":"82"},{"member":{"name":"gameObject","parameterTypes":null,"targetType":"UnityEngine.GameObject","targetTypeName":"UnityEngine.GameObject","$version":"A"},"defaultValues":{"target":null},"position":{"x":119.0,"y":-349.0},"guid":"573aa586-33ac-4eab-958a-cf3e57ed3fbc","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"84"},{"specifyFallback":false,"kind":"Object","defaultValues":{"name":{"$content":"loseRange","$type":"System.String"},"object":null},"position":{"x":246.0,"y":1104.0},"guid":"290d103f-f692-4477-b7c7-2df28350241f","$version":"A","$type":"Unity.VisualScripting.GetVariable","$id":"87"},{"argumentCount":0,"defaultValues":{"name":{"$content":"LostLife","$type":"System.String"},"target":null},"position":{"x":700.0,"y":-490.0},"guid":"2df71afd-6050-4721-b27f-36aa6f668f36","$version":"A","$type":"Unity.VisualScripting.TriggerCustomEvent","$id":"89"},{"kind":"Object","defaultValues":{"name":{"$content":"isChasing","$type":"System.String"},"object":null},"position":{"x":336.0,"y":109.0},"guid":"d1fdcde8-635b-4ad9-9ccc-d9389d81a313","$version":"A","$type":"Unity.VisualScripting.SetVariable","$id":"91"},{"member":{"name":"position","parameterTypes":null,"targetType":"UnityEngine.Transform","targetTypeName":"UnityEngine.Transform","$version":"A"},"defaultValues":{"target":null},"position":{"x":335.0,"y":342.0},"guid":"eb7ea0c0-876d-45fc-ab1c-06e322e15994","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"93"},{"specifyFallback":false,"kind":"Object","defaultValues":{"name":{"$content":"maxX","$type":"System.String"},"object":null},"position":{"x":622.0,"y":1115.0},"guid":"8d073786-e74a-465c-bdd3-ee3a460f3509","$version":"A","$type":"Unity.VisualScripting.GetVariable","$id":"96"},{"coroutine":false,"defaultValues":{},"position":{"x":-141.0,"y":342.0},"guid":"a32c68f1-c6ad-4895-84e1-89e057830dfe","$version":"A","$type":"Unity.VisualScripting.Update","$id":"98"},{"chainable":false,"parameterNames":["tag"],"member":{"name":"CompareTag","parameterTypes":["System.String"],"targetType":"UnityEngine.GameObject","targetTypeName":"UnityEngine.GameObject","$version":"A"},"defaultValues":{"target":null,"%tag":{"$content":"Player","$type":"System.String"}},"position":{"x":397.0,"y":-289.0},"guid":"6daf95a8-66f4-4598-9d32-45f727624b88","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"100"},{"sourceUnit":{"$ref":"39"},"sourceKey":"exit","destinationUnit":{"$ref":"20"},"destinationKey":"assign","guid":"37d49938-f33e-4430-bd29-35ec361b206d","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"82"},"sourceKey":"ifTrue","destinationUnit":{"$ref":"89"},"destinationKey":"enter","guid":"aeb4c034-9047-49f1-86b7-bf0f814ca2e2","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"98"},"sourceKey":"trigger","destinationUnit":{"$ref":"46"},"destinationKey":"enter","guid":"ecab2180-6223-4f9c-8ce7-c9e0bd7f62cb","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"59"},"sourceKey":"ifFalse","destinationUnit":{"$ref":"16"},"destinationKey":"enter","guid":"081c9bd8-a0c7-4722-8b9c-8a75515a982c","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"91"},"sourceKey":"assigned","destinationUnit":{"$ref":"59"},"destinationKey":"enter","guid":"ba579f39-4ad9-43cd-ad5e-f8e467ac589d","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"59"},"sourceKey":"ifTrue","destinationUnit":{"$ref":"39"},"destinationKey":"enter","guid":"a7927a9c-82f3-4b2b-b534-4f1d0a5ba2e0","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"20"},"sourceKey":"assigned","destinationUnit":{"$ref":"61"},"destinationKey":"assign","guid":"38f78bee-590f-4d60-9c43-6d51285a97ac","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"10"},"sourceKey":"trigger","destinationUnit":{"$ref":"82"},"destinationKey":"enter","guid":"c3faf21c-6c85-4ec0-b62f-0abce7d109db","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"46"},"sourceKey":"exit","destinationUnit":{"$ref":"91"},"destinationKey":"assign","guid":"c709ab9f-f082-46e6-b2d1-bc725a956515","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"91"},"sourceKey":"output","destinationUnit":{"$ref":"59"},"destinationKey":"condition","guid":"9ba32b95-bae8-4ca4-9df2-1e0e0d450900","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"50"},"sourceKey":"output","destinationUnit":{"$ref":"14"},"destinationKey":"a","guid":"19ffc199-23d3-4320-afc7-6dc7ad8f76a5","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"84"},"sourceKey":"value","destinationUnit":{"$ref":"89"},"destinationKey":"target","guid":"bb501640-7888-424a-ab3d-bca536d9e70b","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"70"},"sourceKey":"value","destinationUnit":{"$ref":"72"},"destinationKey":"condition","guid":"16c61886-4749-4bca-b27f-46c04ea9a838","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"66"},"sourceKey":"result","destinationUnit":{"$ref":"64"},"destinationKey":"a","guid":"eb34b2b6-e48d-4778-98e8-2590cfb1fcad","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"35"},"sourceKey":"result","destinationUnit":{"$ref":"20"},"destinationKey":"input","guid":"1cb5ca93-36fd-4f34-9a37-ca1b348270c2","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"93"},"sourceKey":"value","destinationUnit":{"$ref":"66"},"destinationKey":"%a","guid":"fb0a6675-3e58-46e8-b69d-586aba684ca3","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"56"},"sourceKey":"value","destinationUnit":{"$ref":"80"},"destinationKey":"b","guid":"15f7228f-af5a-44e0-8f87-389a9f308f35","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"26"},"sourceKey":"value","destinationUnit":{"$ref":"52"},"destinationKey":"%target","guid":"d926401c-8077-4229-b194-a91a5d0c4f1b","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"96"},"sourceKey":"value","destinationUnit":{"$ref":"74"},"destinationKey":"%max","guid":"4def9804-b833-45e5-afb8-013c64713685","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"56"},"sourceKey":"value","destinationUnit":{"$ref":"52"},"destinationKey":"%current","guid":"e9c079ff-0fba-452d-aab6-0bac21afe942","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"29"},"sourceKey":"value","destinationUnit":{"$ref":"35"},"destinationKey":"%y","guid":"2c089618-5961-403c-a3fc-6a981a69b3e9","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"43"},"sourceKey":"value","destinationUnit":{"$ref":"56"},"destinationKey":"target","guid":"0128ff98-f513-497f-ba8a-bca5f13fdaa3","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"43"},"sourceKey":"value","destinationUnit":{"$ref":"29"},"destinationKey":"target","guid":"ce42a641-b075-4604-8851-7178a213faf1","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"14"},"sourceKey":"product","destinationUnit":{"$ref":"52"},"destinationKey":"%maxDelta","guid":"2b216fa7-b051-4136-b848-83ee7ad32416","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"74"},"sourceKey":"result","destinationUnit":{"$ref":"35"},"destinationKey":"%x","guid":"5b74b3d1-b22a-4dbc-83f7-542d49f1e296","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"72"},"sourceKey":"selection","destinationUnit":{"$ref":"64"},"destinationKey":"b","guid":"6cf9afc0-c45b-4412-b538-eb85b6104138","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"12"},"sourceKey":"output","destinationUnit":{"$ref":"72"},"destinationKey":"ifFalse","guid":"85aa4556-77ec-4ab9-b6e0-208ecc9b4529","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"32"},"sourceKey":"value","destinationUnit":{"$ref":"35"},"destinationKey":"%z","guid":"70d8f2be-aa3b-4fed-afb4-e78b49101e85","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"46"},"sourceKey":"result","destinationUnit":{"$ref":"93"},"destinationKey":"target","guid":"5ef56152-d309-485b-bd33-b40e8cbfd0c7","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"93"},"sourceKey":"value","destinationUnit":{"$ref":"26"},"destinationKey":"target","guid":"581f8a13-27d3-4463-9a08-6b66156328c4","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"43"},"sourceKey":"value","destinationUnit":{"$ref":"32"},"destinationKey":"target","guid":"9c8c6434-b8d0-43b0-ad90-0f6858c83cfb","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"84"},"sourceKey":"value","destinationUnit":{"$ref":"100"},"destinationKey":"target","guid":"d6309e08-9674-457f-832a-e36d3b166d53","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"64"},"sourceKey":"comparison","destinationUnit":{"$ref":"91"},"destinationKey":"input","guid":"c5df0b36-e609-45f2-a605-928f5ccecb74","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"26"},"sourceKey":"value","destinationUnit":{"$ref":"80"},"destinationKey":"a","guid":"e441f8b0-9971-4a57-8360-944fa00b378a","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"87"},"sourceKey":"value","destinationUnit":{"$ref":"72"},"destinationKey":"ifTrue","guid":"92a7f0d4-6682-471a-aa31-01f3c32a2244","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"78"},"sourceKey":"value","destinationUnit":{"$ref":"74"},"destinationKey":"%min","guid":"7a37763f-a614-4fa2-a987-a8cff15b0d58","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"10"},"sourceKey":"collider","destinationUnit":{"$ref":"84"},"destinationKey":"target","guid":"e6006b86-ed47-43c5-bb5b-596e300d3b1b","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"100"},"sourceKey":"result","destinationUnit":{"$ref":"82"},"destinationKey":"condition","guid":"f3576d56-f472-4923-8944-968aabee9287","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"80"},"sourceKey":"comparison","destinationUnit":{"$ref":"61"},"destinationKey":"input","guid":"ad325e8b-8725-44a7-b2ac-95d736af98ef","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"52"},"sourceKey":"result","destinationUnit":{"$ref":"74"},"destinationKey":"%value","guid":"5384ceb3-09e2-48d6-b7fa-5913bddee2c1","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"23"},"sourceKey":"value","destinationUnit":{"$ref":"14"},"destinationKey":"b","guid":"c89fd3b5-d548-4cd0-897a-46416d84d0ce","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"43"},"sourceKey":"value","destinationUnit":{"$ref":"66"},"destinationKey":"%b","guid":"e2db6c06-207c-43c2-a314-2d7aed347870","$type":"Unity.VisualScripting.ValueConnection"},{"position":{"xMin":-119.0,"yMin":-548.0,"xMax":897.0,"yMax":-96.0},"label":"Quita vidas ","comment":null,"color":{"r":0.0,"g":0.0,"b":0.0,"a":1.0},"guid":"21f011f4-7ea5-4c74-8a56-c1aa4caaae4d","$version":"A","$type":"Unity.VisualScripting.GraphGroup"},{"position":{"xMin":-239.3333,"yMin":48.99998,"xMax":1523.334,"yMax":1412.667},"label":"Polvoron persigue y ataca ","comment":null,"color":{"r":1.0,"g":0.0,"b":0.0,"a":1.0},"guid":"1c97c840-3e38-45ca-b82e-3c3e416240d6","$version":"A","$type":"Unity.VisualScripting.GraphGroup"}],"$version":"A"}}}'
+    _objectReferences:
+    - {fileID: 1022864619}
+    - {fileID: 1022864619}
+    - {fileID: 1022864617}
+--- !u!114 &1538319482
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1538319478}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e741851cba3ad425c91ecf922cc6b379, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.VisualScripting.Core::Unity.VisualScripting.Variables
+  _data:
+    _json: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"speed","value":{"$content":7.0,"$type":"System.Single"},"typeHandle":{"Identification":"System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"detectionRange","value":{"$content":8.0,"$type":"System.Single"},"typeHandle":{"Identification":"System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"attackRange","value":{"$content":1.5,"$type":"System.Single"},"typeHandle":{"Identification":"System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"minX","value":{"$content":165.11,"$type":"System.Single"},"typeHandle":{"Identification":"System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"maxX","value":{"$content":204.2,"$type":"System.Single"},"typeHandle":{"Identification":"System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"isChasing","value":{"$content":false,"$type":"System.Boolean"},"typeHandle":{"Identification":"System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"loseRange","value":{"$content":10.0,"$type":"System.Single"},"typeHandle":{"Identification":"System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
+    _objectReferences: []
+--- !u!58 &1538319483
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1538319478}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.15756321, y: -1.0658662}
+  m_Radius: 1.1
+--- !u!4 &1538319484
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1538319478}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 179.1, y: -4.34, z: 0}
+  m_LocalScale: {x: 0.7, y: 0.7, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1022864618}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1556532686
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1796430682}
+    m_Modifications:
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 361.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077182364459536276, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_Name
+      value: Queso (33)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+--- !u!4 &1556532687 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+  m_PrefabInstance: {fileID: 1556532686}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1570000608
 PrefabInstance:
@@ -7211,6 +7808,121 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1596326964}
   m_CullTransparentMesh: 1
+--- !u!1 &1637641815
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1637641817}
+  - component: {fileID: 1637641816}
+  - component: {fileID: 1637641818}
+  m_Layer: 0
+  m_Name: PolvoronSprite
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!212 &1637641816
+SpriteRenderer:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1637641815}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 5164103401072942420, guid: 794a26b1de47da543ba2c83d4d66e047, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
+--- !u!4 &1637641817
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1637641815}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -0.73, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1400004071}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &1637641818
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1637641815}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 3276fcb04a3cbe048ace62cf73688927, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1642311866
 GameObject:
   m_ObjectHideFlags: 0
@@ -7598,8 +8310,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4288256409
-  m_fontColor: {r: 0.6, g: 0.6, b: 0.6, a: 1}
+    rgba: 4278696682
+  m_fontColor: {r: 0.9169811, g: 0.7306843, b: 0.025952138, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -7616,8 +8328,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 65
-  m_fontSizeBase: 65
+  m_fontSize: 80
+  m_fontSizeBase: 80
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -8076,6 +8788,9 @@ Transform:
   - {fileID: 272131498}
   - {fileID: 570074892}
   - {fileID: 1322045041}
+  - {fileID: 1556532687}
+  - {fileID: 357717282}
+  - {fileID: 2058894585}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1815179513
@@ -8619,7 +9334,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 114.37492, y: -137.9465}
+  m_AnchoredPosition: {x: 300, y: -137.9465}
   m_SizeDelta: {x: 598.7498, y: 141.8929}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1956465576
@@ -8642,7 +9357,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Monedas recolectadas:'
+  m_text: 'Quesos recolectados:'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: dc36b3fdc14f47ebb36fd484a67e268a, type: 2}
   m_sharedMaterial: {fileID: 2140032, guid: dc36b3fdc14f47ebb36fd484a67e268a, type: 2}
@@ -8783,6 +9498,68 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
   m_PrefabInstance: {fileID: 2020430253}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2058894584
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1796430682}
+    m_Modifications:
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 364.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077182364459536276, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+      propertyPath: m_Name
+      value: Queso (32)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+--- !u!4 &2058894585 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
+  m_PrefabInstance: {fileID: 2058894584}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &2087906890
 GameObject:
@@ -8961,6 +9738,185 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1338271265339660445, guid: 0b5c773c23ab2af44847fcaae21a0678, type: 3}
   m_PrefabInstance: {fileID: 2097489291}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2108388290
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2108388296}
+  - component: {fileID: 2108388295}
+  - component: {fileID: 2108388294}
+  - component: {fileID: 2108388293}
+  - component: {fileID: 2108388292}
+  - component: {fileID: 2108388291}
+  m_Layer: 0
+  m_Name: Polvoron perseguidor (3)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!61 &2108388291
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2108388290}
+  m_Enabled: 0
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.05325365, y: -0.89399874}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 3.4496412, y: 2.7879975}
+  m_EdgeRadius: 0
+--- !u!50 &2108388292
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2108388290}
+  m_BodyType: 1
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 7
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 1
+  m_SleepingMode: 1
+  m_CollisionDetection: 1
+  m_Constraints: 4
+--- !u!114 &2108388293
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2108388290}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2fe5546f775c47d2820aa5e8a715f53, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.VisualScripting.Flow::Unity.VisualScripting.ScriptMachine
+  _data:
+    _json: '{"nest":{"source":"Embed","macro":null,"embed":{"variables":{"Kind":"Flow","collection":{"$content":[],"$version":"A"},"$version":"A"},"controlInputDefinitions":[],"controlOutputDefinitions":[],"valueInputDefinitions":[],"valueOutputDefinitions":[],"title":null,"summary":null,"pan":{"x":273.9682,"y":833.1251},"zoom":0.3,"elements":[{"coroutine":false,"defaultValues":{"target":null},"position":{"x":-97.0,"y":-474.0},"guid":"826e7513-8c64-45d1-9687-76453c0c4411","$version":"A","$type":"Unity.VisualScripting.OnTriggerEnter2D","$id":"10"},{"type":"System.Single","value":{"$content":6.0,"$type":"System.Single"},"defaultValues":{},"position":{"x":547.0,"y":529.0},"guid":"0863e310-71ae-448b-8dbb-8567e9d4c506","$version":"A","$type":"Unity.VisualScripting.Literal","$id":"12"},{"defaultValues":{},"position":{"x":624.0,"y":772.0},"guid":"20b77813-055b-4191-868b-6461d9b85cb9","$version":"A","$type":"Unity.VisualScripting.GenericMultiply","$id":"14"},{"chainable":false,"parameterNames":["name","value"],"member":{"name":"SetBool","parameterTypes":["System.String","System.Boolean"],"targetType":"UnityEngine.Animator","targetTypeName":"UnityEngine.Animator","$version":"A"},"defaultValues":{"target":{"$content":0,"$type":"UnityEngine.Object"},"%name":{"$content":"IsRunning","$type":"System.String"},"%value":{"$content":false,"$type":"System.Boolean"}},"position":{"x":869.0,"y":390.0},"guid":"f0bee525-b514-43f7-8726-01ae5d62f731","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"16"},{"chainable":false,"member":{"name":"position","parameterTypes":null,"targetType":"UnityEngine.Transform","targetTypeName":"UnityEngine.Transform","$version":"A"},"defaultValues":{"target":null,"input":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"}},"position":{"x":1104.0,"y":735.0},"guid":"54f2fa3e-5f39-417f-8f4f-86d975c6030d","$version":"A","$type":"Unity.VisualScripting.SetMember","$id":"20"},{"member":{"name":"deltaTime","parameterTypes":null,"targetType":"UnityEngine.Time","targetTypeName":"UnityEngine.Time","$version":"A"},"defaultValues":{},"position":{"x":421.0,"y":831.0},"guid":"87528beb-2828-4acd-8ede-847ec9039472","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"23"},{"member":{"name":"x","parameterTypes":null,"targetType":"UnityEngine.Vector3","targetTypeName":"UnityEngine.Vector3","$version":"A"},"defaultValues":{"target":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"}},"position":{"x":682.0,"y":349.0},"guid":"68fa89f9-ef17-475f-b998-810e30174ab9","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"26"},{"member":{"name":"y","parameterTypes":null,"targetType":"UnityEngine.Vector3","targetTypeName":"UnityEngine.Vector3","$version":"A"},"defaultValues":{"target":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"}},"position":{"x":265.0,"y":744.0},"guid":"394d06b1-13f0-442c-acc6-f043621b14e3","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"29"},{"member":{"name":"z","parameterTypes":null,"targetType":"UnityEngine.Vector3","targetTypeName":"UnityEngine.Vector3","$version":"A"},"defaultValues":{"target":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"}},"position":{"x":257.0,"y":847.0},"guid":"4de6c986-e2cc-4bc0-82e2-c25d8c850520","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"32"},{"chainable":false,"parameterNames":["x","y","z"],"member":{"name":".ctor","parameterTypes":["System.Single","System.Single","System.Single"],"targetType":"UnityEngine.Vector3","targetTypeName":"UnityEngine.Vector3","$version":"A"},"defaultValues":{"%x":{"$content":0.0,"$type":"System.Single"},"%y":{"$content":0.0,"$type":"System.Single"},"%z":{"$content":0.0,"$type":"System.Single"}},"position":{"x":954.0,"y":867.0},"guid":"4dfead2f-4c8f-47e6-82eb-3a5dc079fdd2","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"35"},{"chainable":false,"parameterNames":["name","value"],"member":{"name":"SetBool","parameterTypes":["System.String","System.Boolean"],"targetType":"UnityEngine.Animator","targetTypeName":"UnityEngine.Animator","$version":"A"},"defaultValues":{"target":{"$content":1,"$type":"UnityEngine.Object"},"%name":{"$content":"IsRunning","$type":"System.String"},"%value":{"$content":true,"$type":"System.Boolean"}},"position":{"x":860.0,"y":213.0},"guid":"aee6b5e8-5dae-43c6-87f6-6184277d24ce","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"39"},{"member":{"name":"position","parameterTypes":null,"targetType":"UnityEngine.Transform","targetTypeName":"UnityEngine.Transform","$version":"A"},"defaultValues":{"target":null},"position":{"x":92.0,"y":503.0},"guid":"83ca0919-db04-4e6b-8c37-0e49e5eec2c5","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"43"},{"chainable":false,"parameterNames":["tag"],"member":{"name":"FindGameObjectWithTag","parameterTypes":["System.String"],"targetType":"UnityEngine.GameObject","targetTypeName":"UnityEngine.GameObject","$version":"A"},"defaultValues":{"%tag":{"$content":"Player","$type":"System.String"}},"position":{"x":65.0,"y":337.0},"guid":"ff55a182-23d9-492b-b5fc-5a1f5ca10fe3","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"46"},{"type":"System.Single","value":{"$content":4.0,"$type":"System.Single"},"defaultValues":{},"position":{"x":443.0,"y":711.0},"guid":"a007a81b-f06d-41f5-90c2-82f5085ea563","$version":"A","$type":"Unity.VisualScripting.Literal","$id":"50"},{"chainable":false,"parameterNames":["current","target","maxDelta"],"member":{"name":"MoveTowards","parameterTypes":["System.Single","System.Single","System.Single"],"targetType":"UnityEngine.Mathf","targetTypeName":"UnityEngine.Mathf","$version":"A"},"defaultValues":{"%current":{"$content":0.0,"$type":"System.Single"},"%target":{"$content":0.0,"$type":"System.Single"},"%maxDelta":{"$content":0.0,"$type":"System.Single"}},"position":{"x":785.0,"y":674.0},"guid":"da64a0fb-4ed2-448b-be91-ae6e82bd65b2","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"52"},{"member":{"name":"x","parameterTypes":null,"targetType":"UnityEngine.Vector3","targetTypeName":"UnityEngine.Vector3","$version":"A"},"defaultValues":{"target":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"}},"position":{"x":252.0,"y":625.0},"guid":"77cd3c5e-7a06-4ec2-9d07-547d22f17f72","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"56"},{"defaultValues":{},"position":{"x":527.0,"y":279.0},"guid":"2b86d344-64b6-4757-8bf7-9e4e7dd5ad78","$version":"A","$type":"Unity.VisualScripting.If","$id":"59"},{"chainable":false,"member":{"name":"flipX","parameterTypes":null,"targetType":"UnityEngine.SpriteRenderer","targetTypeName":"UnityEngine.SpriteRenderer","$version":"A"},"defaultValues":{"target":{"$content":2,"$type":"UnityEngine.Object"},"input":{"$content":false,"$type":"System.Boolean"}},"position":{"x":1246.0,"y":468.0},"guid":"6bc422b1-e191-4221-931a-55139eda977f","$version":"A","$type":"Unity.VisualScripting.SetMember","$id":"61"},{"numeric":true,"defaultValues":{"b":{"$content":0.0,"$type":"System.Single"}},"position":{"x":710.0,"y":456.0},"guid":"f4c89be9-06a8-495f-a87e-3f56d7de840a","$version":"A","$type":"Unity.VisualScripting.Less","$id":"64"},{"chainable":false,"parameterNames":["a","b"],"member":{"name":"Distance","parameterTypes":["UnityEngine.Vector2","UnityEngine.Vector2"],"targetType":"UnityEngine.Vector2","targetTypeName":"UnityEngine.Vector2","$version":"A"},"defaultValues":{"%a":{"x":0.0,"y":0.0,"$type":"UnityEngine.Vector2"},"%b":{"x":0.0,"y":0.0,"$type":"UnityEngine.Vector2"}},"position":{"x":386.0,"y":469.0},"guid":"62eb4f3d-d33c-436f-9189-f5e07974908c","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"66"},{"specifyFallback":false,"kind":"Object","defaultValues":{"name":{"$content":"isChasing","$type":"System.String"},"object":null},"position":{"x":239.0,"y":961.0},"guid":"24938ba6-9cfd-4a9c-b9a3-ff8c8e645f59","$version":"A","$type":"Unity.VisualScripting.GetVariable","$id":"70"},{"defaultValues":{},"position":{"x":452.0,"y":1031.0},"guid":"47afb97e-016f-49b5-be82-a3cd3ef032d1","$version":"A","$type":"Unity.VisualScripting.SelectUnit","$id":"72"},{"chainable":false,"parameterNames":["value","min","max"],"member":{"name":"Clamp","parameterTypes":["System.Single","System.Single","System.Single"],"targetType":"UnityEngine.Mathf","targetTypeName":"UnityEngine.Mathf","$version":"A"},"defaultValues":{"%value":{"$content":0.0,"$type":"System.Single"},"%min":{"$content":0.0,"$type":"System.Single"},"%max":{"$content":0.0,"$type":"System.Single"}},"position":{"x":829.0,"y":1028.0},"guid":"e22dfe88-b1af-471d-b716-60761e0339c0","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"74"},{"specifyFallback":false,"kind":"Object","defaultValues":{"name":{"$content":"minX","$type":"System.String"},"object":null},"position":{"x":619.0,"y":980.0},"guid":"efe22850-e163-45a2-aa9c-b615d3847509","$version":"A","$type":"Unity.VisualScripting.GetVariable","$id":"78"},{"numeric":true,"defaultValues":{"b":{"$content":0.0,"$type":"System.Single"}},"position":{"x":1010.0,"y":566.0},"guid":"39daa7a4-4d9c-44d7-a724-a4e4f6ec161f","$version":"A","$type":"Unity.VisualScripting.Less","$id":"80"},{"defaultValues":{},"position":{"x":546.0,"y":-472.0},"guid":"e36e4f46-6ee9-472d-bac2-3cea029cc9a3","$version":"A","$type":"Unity.VisualScripting.If","$id":"82"},{"member":{"name":"gameObject","parameterTypes":null,"targetType":"UnityEngine.GameObject","targetTypeName":"UnityEngine.GameObject","$version":"A"},"defaultValues":{"target":null},"position":{"x":119.0,"y":-349.0},"guid":"573aa586-33ac-4eab-958a-cf3e57ed3fbc","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"84"},{"specifyFallback":false,"kind":"Object","defaultValues":{"name":{"$content":"loseRange","$type":"System.String"},"object":null},"position":{"x":246.0,"y":1104.0},"guid":"290d103f-f692-4477-b7c7-2df28350241f","$version":"A","$type":"Unity.VisualScripting.GetVariable","$id":"87"},{"argumentCount":0,"defaultValues":{"name":{"$content":"LostLife","$type":"System.String"},"target":null},"position":{"x":700.0,"y":-490.0},"guid":"2df71afd-6050-4721-b27f-36aa6f668f36","$version":"A","$type":"Unity.VisualScripting.TriggerCustomEvent","$id":"89"},{"kind":"Object","defaultValues":{"name":{"$content":"isChasing","$type":"System.String"},"object":null},"position":{"x":336.0,"y":109.0},"guid":"d1fdcde8-635b-4ad9-9ccc-d9389d81a313","$version":"A","$type":"Unity.VisualScripting.SetVariable","$id":"91"},{"member":{"name":"position","parameterTypes":null,"targetType":"UnityEngine.Transform","targetTypeName":"UnityEngine.Transform","$version":"A"},"defaultValues":{"target":null},"position":{"x":335.0,"y":342.0},"guid":"eb7ea0c0-876d-45fc-ab1c-06e322e15994","$version":"A","$type":"Unity.VisualScripting.GetMember","$id":"93"},{"specifyFallback":false,"kind":"Object","defaultValues":{"name":{"$content":"maxX","$type":"System.String"},"object":null},"position":{"x":622.0,"y":1115.0},"guid":"8d073786-e74a-465c-bdd3-ee3a460f3509","$version":"A","$type":"Unity.VisualScripting.GetVariable","$id":"96"},{"coroutine":false,"defaultValues":{},"position":{"x":-141.0,"y":342.0},"guid":"a32c68f1-c6ad-4895-84e1-89e057830dfe","$version":"A","$type":"Unity.VisualScripting.Update","$id":"98"},{"chainable":false,"parameterNames":["tag"],"member":{"name":"CompareTag","parameterTypes":["System.String"],"targetType":"UnityEngine.GameObject","targetTypeName":"UnityEngine.GameObject","$version":"A"},"defaultValues":{"target":null,"%tag":{"$content":"Player","$type":"System.String"}},"position":{"x":397.0,"y":-289.0},"guid":"6daf95a8-66f4-4598-9d32-45f727624b88","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"100"},{"sourceUnit":{"$ref":"39"},"sourceKey":"exit","destinationUnit":{"$ref":"20"},"destinationKey":"assign","guid":"37d49938-f33e-4430-bd29-35ec361b206d","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"82"},"sourceKey":"ifTrue","destinationUnit":{"$ref":"89"},"destinationKey":"enter","guid":"aeb4c034-9047-49f1-86b7-bf0f814ca2e2","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"98"},"sourceKey":"trigger","destinationUnit":{"$ref":"46"},"destinationKey":"enter","guid":"ecab2180-6223-4f9c-8ce7-c9e0bd7f62cb","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"59"},"sourceKey":"ifFalse","destinationUnit":{"$ref":"16"},"destinationKey":"enter","guid":"081c9bd8-a0c7-4722-8b9c-8a75515a982c","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"91"},"sourceKey":"assigned","destinationUnit":{"$ref":"59"},"destinationKey":"enter","guid":"ba579f39-4ad9-43cd-ad5e-f8e467ac589d","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"59"},"sourceKey":"ifTrue","destinationUnit":{"$ref":"39"},"destinationKey":"enter","guid":"a7927a9c-82f3-4b2b-b534-4f1d0a5ba2e0","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"20"},"sourceKey":"assigned","destinationUnit":{"$ref":"61"},"destinationKey":"assign","guid":"38f78bee-590f-4d60-9c43-6d51285a97ac","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"10"},"sourceKey":"trigger","destinationUnit":{"$ref":"82"},"destinationKey":"enter","guid":"c3faf21c-6c85-4ec0-b62f-0abce7d109db","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"46"},"sourceKey":"exit","destinationUnit":{"$ref":"91"},"destinationKey":"assign","guid":"c709ab9f-f082-46e6-b2d1-bc725a956515","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"91"},"sourceKey":"output","destinationUnit":{"$ref":"59"},"destinationKey":"condition","guid":"9ba32b95-bae8-4ca4-9df2-1e0e0d450900","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"50"},"sourceKey":"output","destinationUnit":{"$ref":"14"},"destinationKey":"a","guid":"19ffc199-23d3-4320-afc7-6dc7ad8f76a5","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"84"},"sourceKey":"value","destinationUnit":{"$ref":"89"},"destinationKey":"target","guid":"bb501640-7888-424a-ab3d-bca536d9e70b","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"70"},"sourceKey":"value","destinationUnit":{"$ref":"72"},"destinationKey":"condition","guid":"16c61886-4749-4bca-b27f-46c04ea9a838","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"66"},"sourceKey":"result","destinationUnit":{"$ref":"64"},"destinationKey":"a","guid":"eb34b2b6-e48d-4778-98e8-2590cfb1fcad","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"35"},"sourceKey":"result","destinationUnit":{"$ref":"20"},"destinationKey":"input","guid":"1cb5ca93-36fd-4f34-9a37-ca1b348270c2","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"93"},"sourceKey":"value","destinationUnit":{"$ref":"66"},"destinationKey":"%a","guid":"fb0a6675-3e58-46e8-b69d-586aba684ca3","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"56"},"sourceKey":"value","destinationUnit":{"$ref":"80"},"destinationKey":"b","guid":"15f7228f-af5a-44e0-8f87-389a9f308f35","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"26"},"sourceKey":"value","destinationUnit":{"$ref":"52"},"destinationKey":"%target","guid":"d926401c-8077-4229-b194-a91a5d0c4f1b","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"96"},"sourceKey":"value","destinationUnit":{"$ref":"74"},"destinationKey":"%max","guid":"4def9804-b833-45e5-afb8-013c64713685","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"56"},"sourceKey":"value","destinationUnit":{"$ref":"52"},"destinationKey":"%current","guid":"e9c079ff-0fba-452d-aab6-0bac21afe942","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"29"},"sourceKey":"value","destinationUnit":{"$ref":"35"},"destinationKey":"%y","guid":"2c089618-5961-403c-a3fc-6a981a69b3e9","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"43"},"sourceKey":"value","destinationUnit":{"$ref":"56"},"destinationKey":"target","guid":"0128ff98-f513-497f-ba8a-bca5f13fdaa3","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"43"},"sourceKey":"value","destinationUnit":{"$ref":"29"},"destinationKey":"target","guid":"ce42a641-b075-4604-8851-7178a213faf1","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"14"},"sourceKey":"product","destinationUnit":{"$ref":"52"},"destinationKey":"%maxDelta","guid":"2b216fa7-b051-4136-b848-83ee7ad32416","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"74"},"sourceKey":"result","destinationUnit":{"$ref":"35"},"destinationKey":"%x","guid":"5b74b3d1-b22a-4dbc-83f7-542d49f1e296","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"72"},"sourceKey":"selection","destinationUnit":{"$ref":"64"},"destinationKey":"b","guid":"6cf9afc0-c45b-4412-b538-eb85b6104138","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"12"},"sourceKey":"output","destinationUnit":{"$ref":"72"},"destinationKey":"ifFalse","guid":"85aa4556-77ec-4ab9-b6e0-208ecc9b4529","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"32"},"sourceKey":"value","destinationUnit":{"$ref":"35"},"destinationKey":"%z","guid":"70d8f2be-aa3b-4fed-afb4-e78b49101e85","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"46"},"sourceKey":"result","destinationUnit":{"$ref":"93"},"destinationKey":"target","guid":"5ef56152-d309-485b-bd33-b40e8cbfd0c7","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"93"},"sourceKey":"value","destinationUnit":{"$ref":"26"},"destinationKey":"target","guid":"581f8a13-27d3-4463-9a08-6b66156328c4","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"43"},"sourceKey":"value","destinationUnit":{"$ref":"32"},"destinationKey":"target","guid":"9c8c6434-b8d0-43b0-ad90-0f6858c83cfb","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"84"},"sourceKey":"value","destinationUnit":{"$ref":"100"},"destinationKey":"target","guid":"d6309e08-9674-457f-832a-e36d3b166d53","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"64"},"sourceKey":"comparison","destinationUnit":{"$ref":"91"},"destinationKey":"input","guid":"c5df0b36-e609-45f2-a605-928f5ccecb74","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"26"},"sourceKey":"value","destinationUnit":{"$ref":"80"},"destinationKey":"a","guid":"e441f8b0-9971-4a57-8360-944fa00b378a","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"87"},"sourceKey":"value","destinationUnit":{"$ref":"72"},"destinationKey":"ifTrue","guid":"92a7f0d4-6682-471a-aa31-01f3c32a2244","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"78"},"sourceKey":"value","destinationUnit":{"$ref":"74"},"destinationKey":"%min","guid":"7a37763f-a614-4fa2-a987-a8cff15b0d58","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"10"},"sourceKey":"collider","destinationUnit":{"$ref":"84"},"destinationKey":"target","guid":"e6006b86-ed47-43c5-bb5b-596e300d3b1b","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"100"},"sourceKey":"result","destinationUnit":{"$ref":"82"},"destinationKey":"condition","guid":"f3576d56-f472-4923-8944-968aabee9287","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"80"},"sourceKey":"comparison","destinationUnit":{"$ref":"61"},"destinationKey":"input","guid":"ad325e8b-8725-44a7-b2ac-95d736af98ef","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"52"},"sourceKey":"result","destinationUnit":{"$ref":"74"},"destinationKey":"%value","guid":"5384ceb3-09e2-48d6-b7fa-5913bddee2c1","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"23"},"sourceKey":"value","destinationUnit":{"$ref":"14"},"destinationKey":"b","guid":"c89fd3b5-d548-4cd0-897a-46416d84d0ce","$type":"Unity.VisualScripting.ValueConnection"},{"sourceUnit":{"$ref":"43"},"sourceKey":"value","destinationUnit":{"$ref":"66"},"destinationKey":"%b","guid":"e2db6c06-207c-43c2-a314-2d7aed347870","$type":"Unity.VisualScripting.ValueConnection"},{"position":{"xMin":-119.0,"yMin":-548.0,"xMax":897.0,"yMax":-96.0},"label":"Quita vidas ","comment":null,"color":{"r":0.0,"g":0.0,"b":0.0,"a":1.0},"guid":"21f011f4-7ea5-4c74-8a56-c1aa4caaae4d","$version":"A","$type":"Unity.VisualScripting.GraphGroup"},{"position":{"xMin":-239.3333,"yMin":48.99998,"xMax":1523.334,"yMax":1412.667},"label":"Polvoron persigue y ataca ","comment":null,"color":{"r":1.0,"g":0.0,"b":0.0,"a":1.0},"guid":"1c97c840-3e38-45ca-b82e-3c3e416240d6","$version":"A","$type":"Unity.VisualScripting.GraphGroup"}],"$version":"A"}}}'
+    _objectReferences:
+    - {fileID: 2135377145}
+    - {fileID: 2135377145}
+    - {fileID: 2135377143}
+--- !u!114 &2108388294
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2108388290}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e741851cba3ad425c91ecf922cc6b379, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.VisualScripting.Core::Unity.VisualScripting.Variables
+  _data:
+    _json: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"speed","value":{"$content":7.0,"$type":"System.Single"},"typeHandle":{"Identification":"System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"detectionRange","value":{"$content":8.0,"$type":"System.Single"},"typeHandle":{"Identification":"System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"attackRange","value":{"$content":1.5,"$type":"System.Single"},"typeHandle":{"Identification":"System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"minX","value":{"$content":300.0,"$type":"System.Single"},"typeHandle":{"Identification":"System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"maxX","value":{"$content":337.4,"$type":"System.Single"},"typeHandle":{"Identification":"System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"isChasing","value":{"$content":false,"$type":"System.Boolean"},"typeHandle":{"Identification":"System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"loseRange","value":{"$content":10.0,"$type":"System.Single"},"typeHandle":{"Identification":"System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
+    _objectReferences: []
+--- !u!58 &2108388295
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2108388290}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.15756321, y: -1.0658662}
+  m_Radius: 1.1
+--- !u!4 &2108388296
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2108388290}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 313.3, y: 4.56, z: 0}
+  m_LocalScale: {x: 0.7, y: 0.7, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2135377144}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2113195554
 GameObject:
   m_ObjectHideFlags: 0
@@ -30949,6 +31905,121 @@ MonoBehaviour:
     _objectReferences:
     - {fileID: 1949252082}
     - {fileID: 1672779210}
+--- !u!1 &2135377142
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2135377144}
+  - component: {fileID: 2135377143}
+  - component: {fileID: 2135377145}
+  m_Layer: 0
+  m_Name: PolvoronSprite
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!212 &2135377143
+SpriteRenderer:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2135377142}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 5164103401072942420, guid: 794a26b1de47da543ba2c83d4d66e047, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
+--- !u!4 &2135377144
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2135377142}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -0.73, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2108388296}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &2135377145
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2135377142}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 3276fcb04a3cbe048ace62cf73688927, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &2136840323
 GameObject:
   m_ObjectHideFlags: 0
@@ -31006,4 +32077,7 @@ SceneRoots:
   - {fileID: 1098630323}
   - {fileID: 1796430682}
   - {fileID: 1263069913}
+  - {fileID: 2108388296}
+  - {fileID: 1538319484}
+  - {fileID: 1400004071}
   - {fileID: 1732334982}
